@@ -1,0 +1,41 @@
+basin,variable,grouping,groups,H,p,medians
+Elbe,degree,emission_route,4,70.20755415615962,3.853134080040191e-15,agriculture: 2; industrial/other: 7.5; urban runoff: 17; wastewater: 24
+Elbe,degree,persistence,2,0.5993171803443996,0.43883867136337773,not readily biodegradable: 11; readily biodegradable: 13
+Elbe,degree,mobility,3,2.3794016818340187,0.30431228823576306,mobile (logKoc 2-3): 13; not mobile (logKoc > 3): 20; very mobile (logKoc < 2): 10
+Elbe,degree,parent_or_TP,2,6.491801187578834,0.010837311847628976,TP: 3; parent: 13
+Elbe,Pi,emission_route,4,37.382738638271626,3.818569306227069e-08,agriculture: 0; industrial/other: 0.24; urban runoff: 0.457; wastewater: 0.518
+Elbe,Pi,persistence,2,0.022819617248914296,0.8799270968105627,not readily biodegradable: 0.422; readily biodegradable: 0.314
+Elbe,Pi,mobility,3,2.7464528446208445,0.2532884243694199,mobile (logKoc 2-3): 0.34; not mobile (logKoc > 3): 0.444; very mobile (logKoc < 2): 0.351
+Elbe,Pi,parent_or_TP,2,4.559637159032358,0.032734007690320026,TP: 0; parent: 0.424
+Danube,degree,emission_route,4,42.84718578263803,2.6518917641461477e-09,agriculture: 2; industrial/other: 6; urban runoff: 6.5; wastewater: 12.5
+Danube,degree,persistence,2,0.1713744240930649,0.6788931911503406,not readily biodegradable: 7; readily biodegradable: 7
+Danube,degree,mobility,3,2.3832108355261297,0.3037332536805554,mobile (logKoc 2-3): 7; not mobile (logKoc > 3): 7; very mobile (logKoc < 2): 5
+Danube,degree,parent_or_TP,2,6.428103420375688,0.011232846153688773,TP: 3; parent: 8
+Danube,Pi,emission_route,4,28.6365330550607,2.6699131378980173e-06,agriculture: 0; industrial/other: 0.32; urban runoff: 0.247; wastewater: 0.419
+Danube,Pi,persistence,2,1.4010198186201497,0.23655289439820773,not readily biodegradable: 0.245; readily biodegradable: 0.403
+Danube,Pi,mobility,3,5.110270605450125,0.07768172080770458,mobile (logKoc 2-3): 0.229; not mobile (logKoc > 3): 0.446; very mobile (logKoc < 2): 0.32
+Danube,Pi,parent_or_TP,2,4.685206897443322,0.030423399668437563,TP: 0; parent: 0.344
+Rhine,degree,emission_route,4,42.15835629991272,3.7133755105462878e-09,agriculture: 1; industrial/other: 4; urban runoff: 3; wastewater: 15
+Rhine,degree,persistence,2,0.27089932033964065,0.6027291377168534,not readily biodegradable: 6; readily biodegradable: 6
+Rhine,degree,mobility,3,8.738262793852023,0.01266223424833351,mobile (logKoc 2-3): 7; not mobile (logKoc > 3): 10; very mobile (logKoc < 2): 4
+Rhine,degree,parent_or_TP,2,8.985640552615768,0.002721093870837496,TP: 2; parent: 8
+Rhine,Pi,emission_route,4,51.32550454665436,4.170057765838275e-11,agriculture: 0; industrial/other: 0; urban runoff: 0; wastewater: 0.497
+Rhine,Pi,persistence,2,0.05895447714440303,0.8081561284117069,not readily biodegradable: 0.18; readily biodegradable: 0.208
+Rhine,Pi,mobility,3,6.372316602806142,0.04133034506790122,mobile (logKoc 2-3): 0.219; not mobile (logKoc > 3): 0.32; very mobile (logKoc < 2): 0
+Rhine,Pi,parent_or_TP,2,1.5246443434476418,0.2169180163042542,TP: 0; parent: 0.198
+Tajo,degree,emission_route,4,1.8212478407926984,0.6103221193638759,agriculture: 1.5; industrial/other: 3; urban runoff: 4; wastewater: 3
+Tajo,degree,persistence,2,0.02902883506342378,0.8647124752827472,not readily biodegradable: 3; readily biodegradable: 3
+Tajo,degree,mobility,3,0.013422540187228098,0.993311200183387,mobile (logKoc 2-3): 3; not mobile (logKoc > 3): 5; very mobile (logKoc < 2): 3
+Tajo,degree,parent_or_TP,2,2.5397588721438855,0.11101173849472293,TP: 7; parent: 3
+Tajo,Pi,emission_route,4,2.1556802065850005,0.5407306591268715,agriculture: 0; industrial/other: 0; urban runoff: 0.188; wastewater: 0
+Tajo,Pi,persistence,2,0.9519472499258338,0.3292241364202157,not readily biodegradable: 0; readily biodegradable: 0
+Tajo,Pi,mobility,3,0.42854491674445033,0.8071284461593324,mobile (logKoc 2-3): 0; not mobile (logKoc > 3): 0; very mobile (logKoc < 2): 0
+Tajo,Pi,parent_or_TP,2,0.3063719780261158,0.5799150648772611,TP: 0; parent: 0
+Basque Country,degree,emission_route,4,1.7885928104600923,0.6174204088010289,agriculture: 2; industrial/other: 3; urban runoff: 5; wastewater: 3
+Basque Country,degree,persistence,2,0.006192937915485064,0.9372750462403926,not readily biodegradable: 3; readily biodegradable: 3
+Basque Country,degree,mobility,3,1.8678051013453927,0.39301694512629476,mobile (logKoc 2-3): 3; not mobile (logKoc > 3): 3; very mobile (logKoc < 2): 2
+Basque Country,degree,parent_or_TP,2,1.9604567110869855,0.1614644824646907,TP: 3; parent: 3
+Basque Country,Pi,emission_route,4,3.0274516880809297,0.38741200114064406,agriculture: 0; industrial/other: 0; urban runoff: 0; wastewater: 0
+Basque Country,Pi,persistence,2,1.147979193481025,0.2839725750354969,not readily biodegradable: 0; readily biodegradable: 0
+Basque Country,Pi,mobility,3,2.6116020963893383,0.2709553997554847,mobile (logKoc 2-3): 0; not mobile (logKoc > 3): 0; very mobile (logKoc < 2): 0
+Basque Country,Pi,parent_or_TP,2,5.071872155475831,0.02431710711509479,TP: 0; parent: 0

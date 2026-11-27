@@ -1,0 +1,131 @@
+unit,test,lens,ARI,q95,p,n,sig
+Basin_Elbe,source | detection tertile,emission_route,0.1776631780097943,0.031307347622215986,0.000999000999000999,,True
+Basin_Elbe,"source, frequent compounds only",emission_route,0.22261299582537125,0.03818839741110914,0.000999000999000999,86.0,True
+Basin_Elbe,source | detection tertile,source,0.19106499813447494,0.03009925157037046,0.000999000999000999,,True
+Basin_Elbe,"source, frequent compounds only",source,0.19386236162138035,0.04178877782468103,0.000999000999000999,86.0,True
+Basin_Elbe,source | detection tertile,use_group,0.14812533055804752,0.029112574251211675,0.000999000999000999,,True
+Basin_Elbe,"source, frequent compounds only",use_group,0.14292760574808921,0.04371454068945654,0.000999000999000999,86.0,True
+Basin_Elbe,source | detection tertile,pathway,0.14716853149331705,0.029491517824322848,0.000999000999000999,,True
+Basin_Elbe,"source, frequent compounds only",pathway,0.1224188790560472,0.04058095706325795,0.000999000999000999,86.0,True
+Basin_Elbe,detection tertile | emission route,detection_frequency,0.19718023259878165,0.025739960800128827,0.000999000999000999,,True
+Basin_Elbe,detection tertile (unstratified),detection_frequency,0.19718023259878165,0.01744446377761337,0.000999000999000999,,True
+Basin_Danube,source | detection tertile,emission_route,0.13151811470370706,0.02041615979010937,0.000999000999000999,,True
+Basin_Danube,"source, frequent compounds only",emission_route,0.20606017349379813,0.06683849775574377,0.000999000999000999,69.0,True
+Basin_Danube,source | detection tertile,source,0.1469032215278338,0.024295989772851568,0.000999000999000999,,True
+Basin_Danube,"source, frequent compounds only",source,0.1723828511339441,0.062359891905074065,0.000999000999000999,69.0,True
+Basin_Danube,source | detection tertile,use_group,0.17733408321808308,0.02009072600088769,0.000999000999000999,,True
+Basin_Danube,"source, frequent compounds only",use_group,0.16708709784576734,0.06894542255317557,0.000999000999000999,69.0,True
+Basin_Danube,source | detection tertile,pathway,0.17889207092140308,0.024642874982653995,0.000999000999000999,,True
+Basin_Danube,"source, frequent compounds only",pathway,0.13126582501412312,0.04500962540184853,0.000999000999000999,69.0,True
+Basin_Danube,detection tertile | emission route,detection_frequency,0.1633205031884209,0.01726780008897428,0.000999000999000999,,True
+Basin_Danube,detection tertile (unstratified),detection_frequency,0.1633205031884209,0.014251962561847062,0.000999000999000999,,True
+Basin_Rhine,source | detection tertile,emission_route,0.13180248256023636,0.03679218819890374,0.000999000999000999,,True
+Basin_Rhine,"source, frequent compounds only",emission_route,0.18453400483184604,0.09145351903101456,0.001998001998001998,45.0,True
+Basin_Rhine,source | detection tertile,source,0.1337314668510937,0.03710920738448491,0.000999000999000999,,True
+Basin_Rhine,"source, frequent compounds only",source,0.15169172011947316,0.083827057729031,0.008991008991008992,45.0,True
+Basin_Rhine,source | detection tertile,use_group,0.141661420571679,0.031207241882965787,0.000999000999000999,,True
+Basin_Rhine,"source, frequent compounds only",use_group,0.1318457010929341,0.0926070887129537,0.013986013986013986,45.0,True
+Basin_Rhine,source | detection tertile,pathway,0.16256482964279032,0.0273073297994725,0.000999000999000999,,True
+Basin_Rhine,"source, frequent compounds only",pathway,0.08297911031300434,0.07172732025549519,0.03696303696303696,45.0,True
+Basin_Rhine,detection tertile | emission route,detection_frequency,0.18999823773818625,0.03472404832934032,0.000999000999000999,,True
+Basin_Rhine,detection tertile (unstratified),detection_frequency,0.18999823773818625,0.01826641535052255,0.000999000999000999,,True
+Basin_Tajo,source | detection tertile,emission_route,0.03553270230697395,0.031999855062677156,0.03896103896103896,,True
+Basin_Tajo,"source, frequent compounds only",emission_route,0.2648200608540552,0.21715454831602068,0.015984015984015984,22.0,True
+Basin_Tajo,source | detection tertile,source,0.048598041213632384,0.0408839712775267,0.024975024975024976,,True
+Basin_Tajo,"source, frequent compounds only",source,0.16421912910228578,0.24288085812795301,0.07892107892107893,22.0,False
+Basin_Tajo,source | detection tertile,use_group,0.03843485500208131,0.044123768558345926,0.0989010989010989,,False
+Basin_Tajo,"source, frequent compounds only",use_group,0.1798097575943541,0.28106781221233507,0.08291708291708291,22.0,False
+Basin_Tajo,source | detection tertile,pathway,0.0617782909930716,0.04301385681293302,0.017982017982017984,,True
+Basin_Tajo,"source, frequent compounds only",pathway,0.193084594745102,0.12291803776641523,0.014985014985014986,22.0,True
+Basin_Tajo,detection tertile | emission route,detection_frequency,0.24702949759416784,0.02646238072781298,0.000999000999000999,,True
+Basin_Tajo,detection tertile (unstratified),detection_frequency,0.24702949759416784,0.03153288916152229,0.000999000999000999,,True
+Basin_Basque_Country_internal_basins,source | detection tertile,emission_route,0.053946707279981194,0.06322173956155,0.11188811188811189,,False
+Basin_Basque_Country_internal_basins,"source, frequent compounds only",emission_route,0.026320473866740326,0.074357793941626,0.3046953046953047,43.0,False
+Basin_Basque_Country_internal_basins,source | detection tertile,source,0.056493637865409105,0.06550515994883403,0.10589410589410589,,False
+Basin_Basque_Country_internal_basins,"source, frequent compounds only",source,0.0473510773130545,0.08223067173637516,0.14585414585414586,43.0,False
+Basin_Basque_Country_internal_basins,source | detection tertile,use_group,0.06758031369873926,0.06758031369873926,0.055944055944055944,,False
+Basin_Basque_Country_internal_basins,"source, frequent compounds only",use_group,0.055759289532982814,0.09122372936272993,0.14485514485514486,43.0,False
+Basin_Basque_Country_internal_basins,source | detection tertile,pathway,0.08449925567948911,0.07202649349528598,0.026973026973026972,,True
+Basin_Basque_Country_internal_basins,"source, frequent compounds only",pathway,0.06883898859189429,0.09263206175405697,0.12087912087912088,43.0,False
+Basin_Basque_Country_internal_basins,detection tertile | emission route,detection_frequency,0.12142923836272725,0.030196862097794534,0.000999000999000999,,True
+Basin_Basque_Country_internal_basins,detection tertile (unstratified),detection_frequency,0.12142923836272725,0.026126647269870535,0.000999000999000999,,True
+Sec_Elbe_Upper,source | detection tertile,emission_route,0.14056992347525182,0.053199387899057905,0.000999000999000999,,True
+Sec_Elbe_Upper,"source, frequent compounds only",emission_route,0.13816192004433003,0.045659268983328415,0.000999000999000999,80.0,True
+Sec_Elbe_Upper,source | detection tertile,source,0.11533191153840752,0.05431771856607767,0.000999000999000999,,True
+Sec_Elbe_Upper,"source, frequent compounds only",source,0.11357384579982815,0.04853034624421818,0.000999000999000999,80.0,True
+Sec_Elbe_Upper,source | detection tertile,use_group,0.10131425955092067,0.05904229346919103,0.000999000999000999,,True
+Sec_Elbe_Upper,"source, frequent compounds only",use_group,0.09202067885275331,0.052109499901225986,0.004995004995004995,80.0,True
+Sec_Elbe_Upper,source | detection tertile,pathway,0.10968051908626857,0.043622990769701483,0.000999000999000999,,True
+Sec_Elbe_Upper,"source, frequent compounds only",pathway,0.10616531892602894,0.047553208691670186,0.001998001998001998,80.0,True
+Sec_Elbe_Upper,detection tertile | emission route,detection_frequency,0.1463050705516401,0.03242749094901077,0.000999000999000999,,True
+Sec_Elbe_Upper,detection tertile (unstratified),detection_frequency,0.1463050705516401,0.014474515637914007,0.000999000999000999,,True
+Sec_Elbe_Middle,source | detection tertile,emission_route,0.14596254495165378,0.04666715391651807,0.000999000999000999,,True
+Sec_Elbe_Middle,"source, frequent compounds only",emission_route,0.269681162761655,0.07586193646310653,0.000999000999000999,65.0,True
+Sec_Elbe_Middle,source | detection tertile,source,0.15414732256045854,0.04329218091364639,0.000999000999000999,,True
+Sec_Elbe_Middle,"source, frequent compounds only",source,0.24347928452597514,0.07485023955008563,0.000999000999000999,65.0,True
+Sec_Elbe_Middle,source | detection tertile,use_group,0.15764333272785164,0.05215095110328704,0.000999000999000999,,True
+Sec_Elbe_Middle,"source, frequent compounds only",use_group,0.2311663928655245,0.08084956582961746,0.000999000999000999,65.0,True
+Sec_Elbe_Middle,source | detection tertile,pathway,0.10633073454100742,0.039258962011771,0.000999000999000999,,True
+Sec_Elbe_Middle,"source, frequent compounds only",pathway,0.134456657671296,0.05747186204172962,0.002997002997002997,65.0,True
+Sec_Elbe_Middle,detection tertile | emission route,detection_frequency,0.13093825637131604,0.025754196130542768,0.000999000999000999,,True
+Sec_Elbe_Middle,detection tertile (unstratified),detection_frequency,0.13093825637131604,0.02230553841773053,0.000999000999000999,,True
+Sec_Elbe_Lower,source | detection tertile,emission_route,0.0937654110720768,0.03046463436862955,0.000999000999000999,,True
+Sec_Elbe_Lower,"source, frequent compounds only",emission_route,0.11276264681135534,0.03846198176600085,0.000999000999000999,80.0,True
+Sec_Elbe_Lower,source | detection tertile,source,0.10553790712599725,0.03394764189829671,0.000999000999000999,,True
+Sec_Elbe_Lower,"source, frequent compounds only",source,0.10995412354635656,0.044452911859291885,0.000999000999000999,80.0,True
+Sec_Elbe_Lower,source | detection tertile,use_group,0.09877040595355008,0.023746134494595693,0.000999000999000999,,True
+Sec_Elbe_Lower,"source, frequent compounds only",use_group,0.09294291249099594,0.048940143085928485,0.002997002997002997,80.0,True
+Sec_Elbe_Lower,source | detection tertile,pathway,0.0888900467360782,0.02532423604324644,0.000999000999000999,,True
+Sec_Elbe_Lower,"source, frequent compounds only",pathway,0.07571197008530063,0.04362720536195993,0.007992007992007992,80.0,True
+Sec_Elbe_Lower,detection tertile | emission route,detection_frequency,0.24503889392265676,0.02038265635870739,0.000999000999000999,,True
+Sec_Elbe_Lower,detection tertile (unstratified),detection_frequency,0.24503889392265676,0.016199950597015178,0.000999000999000999,,True
+Sec_Rhine_Upper,source | detection tertile,emission_route,0.10814106500869372,0.04884850423364843,0.000999000999000999,,True
+Sec_Rhine_Upper,"source, frequent compounds only",emission_route,0.2311788590827398,0.09279105371763297,0.000999000999000999,22.0,True
+Sec_Rhine_Upper,source | detection tertile,source,0.1047283703540506,0.06012408987346949,0.000999000999000999,,True
+Sec_Rhine_Upper,"source, frequent compounds only",source,0.1136304177204151,0.13377518095404203,0.08291708291708291,22.0,False
+Sec_Rhine_Upper,source | detection tertile,use_group,0.10421664056459766,0.05568661657712666,0.000999000999000999,,True
+Sec_Rhine_Upper,"source, frequent compounds only",use_group,0.1188231683255141,0.11983601525847236,0.06693306693306693,22.0,False
+Sec_Rhine_Upper,source | detection tertile,pathway,0.0753703156872508,0.04348653346956981,0.001998001998001998,,True
+Sec_Rhine_Upper,"source, frequent compounds only",pathway,0.07480115078693518,0.10086309020138771,0.15884115884115885,22.0,False
+Sec_Rhine_Upper,detection tertile | emission route,detection_frequency,0.18762253714942267,0.03782243761669211,0.000999000999000999,,True
+Sec_Rhine_Upper,detection tertile (unstratified),detection_frequency,0.18762253714942267,0.028603969953139456,0.000999000999000999,,True
+Sec_Rhine_Lower,source | detection tertile,emission_route,0.15729669603069102,0.13696027247243242,0.006993006993006993,,True
+Sec_Rhine_Lower,"source, frequent compounds only",emission_route,0.08055529761352029,0.07167177391896493,0.03796203796203796,42.0,True
+Sec_Rhine_Lower,source | detection tertile,source,0.14735546493264445,0.13106808126373604,0.017982017982017984,,True
+Sec_Rhine_Lower,"source, frequent compounds only",source,0.10646309326523405,0.07839387106414192,0.025974025974025976,42.0,True
+Sec_Rhine_Lower,source | detection tertile,use_group,0.106841388422203,0.10200915066794983,0.03996003996003996,,True
+Sec_Rhine_Lower,"source, frequent compounds only",use_group,0.09913864932127314,0.0709132284122791,0.014985014985014986,42.0,True
+Sec_Rhine_Lower,source | detection tertile,pathway,0.0529900814719229,0.06248839346510412,0.1088911088911089,,False
+Sec_Rhine_Lower,"source, frequent compounds only",pathway,0.04451506705502763,0.054340104925927085,0.10789210789210789,42.0,False
+Sec_Rhine_Lower,detection tertile | emission route,detection_frequency,0.335518658826965,0.09212436981302188,0.000999000999000999,,True
+Sec_Rhine_Lower,detection tertile (unstratified),detection_frequency,0.335518658826965,0.035382142926335756,0.000999000999000999,,True
+Sec_Danube_Upper,source | detection tertile,emission_route,0.07786347657274778,0.03131014219004141,0.000999000999000999,,True
+Sec_Danube_Upper,"source, frequent compounds only",emission_route,0.22136710626268663,0.129462895854348,0.005994005994005994,41.0,True
+Sec_Danube_Upper,source | detection tertile,source,0.06144790426903231,0.025008840741177322,0.000999000999000999,,True
+Sec_Danube_Upper,"source, frequent compounds only",source,0.11917753229954951,0.10698621786770937,0.03896103896103896,41.0,True
+Sec_Danube_Upper,source | detection tertile,use_group,0.04980668947620016,0.029487417782387892,0.002997002997002997,,True
+Sec_Danube_Upper,"source, frequent compounds only",use_group,0.06781245559320005,0.12300777072255005,0.16383616383616384,41.0,False
+Sec_Danube_Upper,source | detection tertile,pathway,0.05156875799395557,0.02959207461655266,0.008991008991008992,,True
+Sec_Danube_Upper,"source, frequent compounds only",pathway,0.02918906027749623,0.07109456846695683,0.25674325674325676,41.0,False
+Sec_Danube_Upper,detection tertile | emission route,detection_frequency,0.20256490459806067,0.018642477322489834,0.000999000999000999,,True
+Sec_Danube_Upper,detection tertile (unstratified),detection_frequency,0.20256490459806067,0.01951829840475446,0.000999000999000999,,True
+Sec_Danube_Middle,source | detection tertile,emission_route,0.1428277142600941,0.04176575736918037,0.000999000999000999,,True
+Sec_Danube_Middle,"source, frequent compounds only",emission_route,0.32456879270968003,0.15006464167789055,0.000999000999000999,44.0,True
+Sec_Danube_Middle,source | detection tertile,source,0.12983932548965493,0.037454978411081724,0.000999000999000999,,True
+Sec_Danube_Middle,"source, frequent compounds only",source,0.21595511378200563,0.11357124547862493,0.001998001998001998,44.0,True
+Sec_Danube_Middle,source | detection tertile,use_group,0.11536308857028112,0.03500143317606987,0.000999000999000999,,True
+Sec_Danube_Middle,"source, frequent compounds only",use_group,0.17149238817374948,0.13812966554987363,0.017982017982017984,44.0,True
+Sec_Danube_Middle,source | detection tertile,pathway,0.08548036901428235,0.040132288138957514,0.001998001998001998,,True
+Sec_Danube_Middle,"source, frequent compounds only",pathway,0.08779325885274633,0.08779325885274633,0.055944055944055944,44.0,False
+Sec_Danube_Middle,detection tertile | emission route,detection_frequency,0.22000886325894464,0.023380872517791137,0.000999000999000999,,True
+Sec_Danube_Middle,detection tertile (unstratified),detection_frequency,0.22000886325894464,0.019368056380216575,0.000999000999000999,,True
+Sec_Danube_Lower,source | detection tertile,emission_route,0.07902344642070067,0.04898577198829487,0.001998001998001998,,True
+Sec_Danube_Lower,"source, frequent compounds only",emission_route,0.11305230726139626,0.047860794062040475,0.000999000999000999,49.0,True
+Sec_Danube_Lower,source | detection tertile,source,0.0925789218022327,0.04470817963919571,0.000999000999000999,,True
+Sec_Danube_Lower,"source, frequent compounds only",source,0.1483130550727398,0.05497749946427296,0.000999000999000999,49.0,True
+Sec_Danube_Lower,source | detection tertile,use_group,0.09627406851712929,0.04263565891472868,0.000999000999000999,,True
+Sec_Danube_Lower,"source, frequent compounds only",use_group,0.12905966266083785,0.059184793189501074,0.002997002997002997,49.0,True
+Sec_Danube_Lower,source | detection tertile,pathway,0.14703106135440677,0.0431566238612666,0.000999000999000999,,True
+Sec_Danube_Lower,"source, frequent compounds only",pathway,0.1931374030965903,0.05916776436545812,0.000999000999000999,49.0,True
+Sec_Danube_Lower,detection tertile | emission route,detection_frequency,0.17542302536555374,0.02910711106951665,0.000999000999000999,,True
+Sec_Danube_Lower,detection tertile (unstratified),detection_frequency,0.17542302536555374,0.020427353441785638,0.000999000999000999,,True

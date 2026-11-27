@@ -1,0 +1,247 @@
+unit,family,compound_1,compound_2,pair_type,compound_class,same_community,expected_same
+Basin_Elbe,Atrazine,Desethylatrazine,Atrazine,parent-TP,pesticide,False,0.19259054973340686
+Basin_Elbe,Atrazine,Desethylatrazine,2-Hydroxyatrazine,TP-TP,pesticide,True,0.19259054973340686
+Basin_Elbe,Atrazine,Atrazine,2-Hydroxyatrazine,parent-TP,pesticide,False,0.19259054973340686
+Basin_Elbe,Carbamazepine,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",parent-TP,pharmaceutical,True,0.19259054973340686
+Basin_Elbe,Carbamazepine,Carbamazepine,2-Hydroxycarbamazepine,parent-TP,pharmaceutical,True,0.19259054973340686
+Basin_Elbe,Carbamazepine,Carbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",parent-TP,pharmaceutical,True,0.19259054973340686
+Basin_Elbe,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",2-Hydroxycarbamazepine,TP-TP,pharmaceutical,True,0.19259054973340686
+Basin_Elbe,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine","10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,True,0.19259054973340686
+Basin_Elbe,Carbamazepine,2-Hydroxycarbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,True,0.19259054973340686
+Basin_Elbe,DEET,DEET,DEET carboxylic acid,parent-TP,repellent,True,0.19259054973340686
+Basin_Elbe,Dimethachlor,Dimethachlor ESA,Dimethachlor CGA369873,TP-TP,pesticide,True,0.19259054973340686
+Basin_Elbe,Dimethenamid,Dimethenamid,Dimethenamid ESA,parent-TP,pesticide,False,0.19259054973340686
+Basin_Elbe,Gabapentin,Gabapentin,Gabapentin-Lactam,parent-parent,pharmaceutical,False,0.19259054973340686
+Basin_Elbe,Metalaxyl,Metalaxyl,Metalaxyl CGA108906,parent-TP,pesticide,False,0.19259054973340686
+Basin_Elbe,Metamizole,N-Acetyl-4-aminoantipyrine,4-Aminoantipyrine,TP-TP,pharmaceutical,False,0.19259054973340686
+Basin_Elbe,Metamizole,N-Acetyl-4-aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,True,0.19259054973340686
+Basin_Elbe,Metamizole,4-Aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,False,0.19259054973340686
+Basin_Elbe,Metazachlor,Metazachlor,Metazachlor ESA,parent-TP,pesticide,False,0.19259054973340686
+Basin_Elbe,Metazachlor,Metazachlor,Metazachlor OA,parent-TP,pesticide,False,0.19259054973340686
+Basin_Elbe,Metazachlor,Metazachlor,Metazachlor BH479-12,parent-TP,pesticide,False,0.19259054973340686
+Basin_Elbe,Metazachlor,Metazachlor ESA,Metazachlor OA,TP-TP,pesticide,True,0.19259054973340686
+Basin_Elbe,Metazachlor,Metazachlor ESA,Metazachlor BH479-12,TP-TP,pesticide,True,0.19259054973340686
+Basin_Elbe,Metazachlor,Metazachlor OA,Metazachlor BH479-12,TP-TP,pesticide,True,0.19259054973340686
+Basin_Elbe,Metformin,Metformin,Guanylurea,parent-TP,pharmaceutical,False,0.19259054973340686
+Basin_Elbe,Metolachlor,Metolachlor,Metolachlor OA,parent-TP,pesticide,False,0.19259054973340686
+Basin_Elbe,Metolachlor,Metolachlor,Metolachlor ESA,parent-TP,pesticide,False,0.19259054973340686
+Basin_Elbe,Metolachlor,Metolachlor,Metolachlor-NOA 413173,parent-TP,pesticide,False,0.19259054973340686
+Basin_Elbe,Metolachlor,Metolachlor,Metolachlor CGA 357704,parent-TP,pesticide,False,0.19259054973340686
+Basin_Elbe,Metolachlor,Metolachlor OA,Metolachlor ESA,TP-TP,pesticide,True,0.19259054973340686
+Basin_Elbe,Metolachlor,Metolachlor OA,Metolachlor-NOA 413173,TP-TP,pesticide,True,0.19259054973340686
+Basin_Elbe,Metolachlor,Metolachlor OA,Metolachlor CGA 357704,TP-TP,pesticide,True,0.19259054973340686
+Basin_Elbe,Metolachlor,Metolachlor ESA,Metolachlor-NOA 413173,TP-TP,pesticide,True,0.19259054973340686
+Basin_Elbe,Metolachlor,Metolachlor ESA,Metolachlor CGA 357704,TP-TP,pesticide,True,0.19259054973340686
+Basin_Elbe,Metolachlor,Metolachlor-NOA 413173,Metolachlor CGA 357704,TP-TP,pesticide,True,0.19259054973340686
+Basin_Elbe,Metoprolol,Metoprolol,Metoprolol acid,parent-TP,pharmaceutical,True,0.19259054973340686
+Basin_Elbe,Sulfamethoxazole,Sulfamethoxazole,Acetyl-sulfamethoxazole,parent-TP,pharmaceutical,False,0.19259054973340686
+Basin_Elbe,Terbuthylazine,Desethylterbutylazine,Terbuthylazine,parent-TP,pesticide,True,0.19259054973340686
+Basin_Elbe,Terbuthylazine,Desethylterbutylazine,Terbuthylazine-2-hydroxy,TP-TP,pesticide,False,0.19259054973340686
+Basin_Elbe,Terbuthylazine,Terbuthylazine,Terbuthylazine-2-hydroxy,parent-TP,pesticide,False,0.19259054973340686
+Basin_Danube,Atrazine,Desethylatrazine,Atrazine,parent-TP,pesticide,True,0.13775926833251673
+Basin_Danube,Atrazine,Desethylatrazine,2-Hydroxyatrazine,TP-TP,pesticide,False,0.13775926833251673
+Basin_Danube,Atrazine,Atrazine,2-Hydroxyatrazine,parent-TP,pesticide,False,0.13775926833251673
+Basin_Danube,Carbamazepine,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",parent-TP,pharmaceutical,True,0.13775926833251673
+Basin_Danube,Carbamazepine,Carbamazepine,2-Hydroxycarbamazepine,parent-TP,pharmaceutical,True,0.13775926833251673
+Basin_Danube,Carbamazepine,Carbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",parent-TP,pharmaceutical,False,0.13775926833251673
+Basin_Danube,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",2-Hydroxycarbamazepine,TP-TP,pharmaceutical,True,0.13775926833251673
+Basin_Danube,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine","10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,False,0.13775926833251673
+Basin_Danube,Carbamazepine,2-Hydroxycarbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,False,0.13775926833251673
+Basin_Danube,Chloridazon,Desphenyl chloridazon,Methyldesphenylchloridazon,TP-TP,pesticide,False,0.13775926833251673
+Basin_Danube,Cyromazine,Melamine,Cyromazine,parent-parent,industrial,False,0.13775926833251673
+Basin_Danube,Dimethachlor,Dimethachlor ESA,Dimethachlor CGA369873,TP-TP,pesticide,False,0.13775926833251673
+Basin_Danube,Dimethenamid,Dimethenamid,Dimethenamid ESA,parent-TP,pesticide,False,0.13775926833251673
+Basin_Danube,Gabapentin,Gabapentin,Gabapentin-Lactam,parent-parent,pharmaceutical,False,0.13775926833251673
+Basin_Danube,Losartan,Losartan,Losartan Carboxylic acid,parent-TP,pharmaceutical,True,0.13775926833251673
+Basin_Danube,Metamizole,N-Acetyl-4-aminoantipyrine,4-Aminoantipyrine,TP-TP,pharmaceutical,False,0.13775926833251673
+Basin_Danube,Metamizole,N-Acetyl-4-aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,True,0.13775926833251673
+Basin_Danube,Metamizole,4-Aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,False,0.13775926833251673
+Basin_Danube,Metazachlor,Metazachlor ESA,Metazachlor BH479-12,TP-TP,pesticide,False,0.13775926833251673
+Basin_Danube,Metolachlor,Metolachlor,Metolachlor OA,parent-TP,pesticide,False,0.13775926833251673
+Basin_Danube,Metolachlor,Metolachlor,Metolachlor ESA,parent-TP,pesticide,False,0.13775926833251673
+Basin_Danube,Metolachlor,Metolachlor,Metolachlor-NOA 413173,parent-TP,pesticide,True,0.13775926833251673
+Basin_Danube,Metolachlor,Metolachlor,Metolachlor CGA 357704,parent-TP,pesticide,True,0.13775926833251673
+Basin_Danube,Metolachlor,Metolachlor OA,Metolachlor ESA,TP-TP,pesticide,True,0.13775926833251673
+Basin_Danube,Metolachlor,Metolachlor OA,Metolachlor-NOA 413173,TP-TP,pesticide,False,0.13775926833251673
+Basin_Danube,Metolachlor,Metolachlor OA,Metolachlor CGA 357704,TP-TP,pesticide,False,0.13775926833251673
+Basin_Danube,Metolachlor,Metolachlor ESA,Metolachlor-NOA 413173,TP-TP,pesticide,False,0.13775926833251673
+Basin_Danube,Metolachlor,Metolachlor ESA,Metolachlor CGA 357704,TP-TP,pesticide,False,0.13775926833251673
+Basin_Danube,Metolachlor,Metolachlor-NOA 413173,Metolachlor CGA 357704,TP-TP,pesticide,True,0.13775926833251673
+Basin_Danube,Metoprolol,Metoprolol,Metoprolol acid,parent-TP,pharmaceutical,True,0.13775926833251673
+Basin_Danube,Sulfamethoxazole,Sulfamethoxazole,Acetyl-sulfamethoxazole,parent-TP,pharmaceutical,True,0.13775926833251673
+Basin_Danube,Terbuthylazine,Desethylterbutylazine,Terbuthylazine,parent-TP,pesticide,True,0.13775926833251673
+Basin_Danube,Terbuthylazine,Desethylterbutylazine,Terbuthylazine-2-hydroxy,TP-TP,pesticide,True,0.13775926833251673
+Basin_Danube,Terbuthylazine,Terbuthylazine,Terbuthylazine-2-hydroxy,parent-TP,pesticide,True,0.13775926833251673
+Basin_Danube,Tetraacetylethylenediamine,Diacetylethylenediamine,Tetraacetylethylenediamine,parent-TP,surfactant,False,0.13775926833251673
+Basin_Rhine,Carbamazepine,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",parent-TP,pharmaceutical,False,0.1325068870523416
+Basin_Rhine,Carbamazepine,Carbamazepine,2-Hydroxycarbamazepine,parent-TP,pharmaceutical,False,0.1325068870523416
+Basin_Rhine,Carbamazepine,Carbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",parent-TP,pharmaceutical,False,0.1325068870523416
+Basin_Rhine,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",2-Hydroxycarbamazepine,TP-TP,pharmaceutical,False,0.1325068870523416
+Basin_Rhine,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine","10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,True,0.1325068870523416
+Basin_Rhine,Carbamazepine,2-Hydroxycarbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,False,0.1325068870523416
+Basin_Rhine,Chloridazon,Desphenyl chloridazon,Methyldesphenylchloridazon,TP-TP,pesticide,False,0.1325068870523416
+Basin_Rhine,Cyromazine,Melamine,Cyromazine,parent-parent,industrial,False,0.1325068870523416
+Basin_Rhine,DEET,DEET,DEET carboxylic acid,parent-TP,repellent,False,0.1325068870523416
+Basin_Rhine,Diazinon,Diazinon,2-Isopropyl-6-methyl-pyrimidin-4-ol,parent-TP,pesticide,False,0.1325068870523416
+Basin_Rhine,Gabapentin,Gabapentin,Gabapentin-Lactam,parent-parent,pharmaceutical,False,0.1325068870523416
+Basin_Rhine,Losartan,Losartan,Losartan Carboxylic acid,parent-TP,pharmaceutical,True,0.1325068870523416
+Basin_Rhine,Metamizole,N-Acetyl-4-aminoantipyrine,4-Aminoantipyrine,TP-TP,pharmaceutical,False,0.1325068870523416
+Basin_Rhine,Metamizole,N-Acetyl-4-aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,True,0.1325068870523416
+Basin_Rhine,Metamizole,4-Aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,False,0.1325068870523416
+Basin_Rhine,Metazachlor,Metazachlor ESA,Metazachlor OA,TP-TP,pesticide,False,0.1325068870523416
+Basin_Rhine,Metformin,Metformin,Guanylurea,parent-TP,pharmaceutical,False,0.1325068870523416
+Basin_Rhine,Metolachlor,Metolachlor,Metolachlor OA,parent-TP,pesticide,True,0.1325068870523416
+Basin_Rhine,Metolachlor,Metolachlor,Metolachlor ESA,parent-TP,pesticide,True,0.1325068870523416
+Basin_Rhine,Metolachlor,Metolachlor,Metolachlor-NOA 413173,parent-TP,pesticide,False,0.1325068870523416
+Basin_Rhine,Metolachlor,Metolachlor,Metolachlor CGA 357704,parent-TP,pesticide,False,0.1325068870523416
+Basin_Rhine,Metolachlor,Metolachlor OA,Metolachlor ESA,TP-TP,pesticide,True,0.1325068870523416
+Basin_Rhine,Metolachlor,Metolachlor OA,Metolachlor-NOA 413173,TP-TP,pesticide,False,0.1325068870523416
+Basin_Rhine,Metolachlor,Metolachlor OA,Metolachlor CGA 357704,TP-TP,pesticide,False,0.1325068870523416
+Basin_Rhine,Metolachlor,Metolachlor ESA,Metolachlor-NOA 413173,TP-TP,pesticide,False,0.1325068870523416
+Basin_Rhine,Metolachlor,Metolachlor ESA,Metolachlor CGA 357704,TP-TP,pesticide,False,0.1325068870523416
+Basin_Rhine,Metolachlor,Metolachlor-NOA 413173,Metolachlor CGA 357704,TP-TP,pesticide,True,0.1325068870523416
+Basin_Rhine,Metoprolol,Metoprolol,Metoprolol acid,parent-TP,pharmaceutical,True,0.1325068870523416
+Basin_Rhine,Sulfamethoxazole,Sulfamethoxazole,Acetyl-sulfamethoxazole,parent-TP,pharmaceutical,False,0.1325068870523416
+Basin_Rhine,Terbuthylazine,Desethylterbutylazine,Terbuthylazine,parent-TP,pesticide,True,0.1325068870523416
+Basin_Rhine,Terbuthylazine,Desethylterbutylazine,Terbuthylazine-2-hydroxy,TP-TP,pesticide,False,0.1325068870523416
+Basin_Rhine,Terbuthylazine,Desethylterbutylazine,2-Hydroxydesethylterbuthylazine,TP-TP,pesticide,True,0.1325068870523416
+Basin_Rhine,Terbuthylazine,Terbuthylazine,Terbuthylazine-2-hydroxy,parent-TP,pesticide,False,0.1325068870523416
+Basin_Rhine,Terbuthylazine,Terbuthylazine,2-Hydroxydesethylterbuthylazine,parent-TP,pesticide,True,0.1325068870523416
+Basin_Rhine,Terbuthylazine,Terbuthylazine-2-hydroxy,2-Hydroxydesethylterbuthylazine,TP-TP,pesticide,False,0.1325068870523416
+Basin_Tajo,Carbamazepine,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",parent-TP,pharmaceutical,True,0.10442890442890443
+Basin_Tajo,Carbamazepine,Carbamazepine,2-Hydroxycarbamazepine,parent-TP,pharmaceutical,True,0.10442890442890443
+Basin_Tajo,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",2-Hydroxycarbamazepine,TP-TP,pharmaceutical,True,0.10442890442890443
+Basin_Tajo,DEET,DEET,DEET carboxylic acid,parent-TP,repellent,False,0.10442890442890443
+Basin_Tajo,Losartan,Losartan,Losartan Carboxylic acid,parent-TP,pharmaceutical,False,0.10442890442890443
+Basin_Tajo,Metamizole,N-Acetyl-4-aminoantipyrine,4-Aminoantipyrine,TP-TP,pharmaceutical,False,0.10442890442890443
+Basin_Tajo,Metamizole,N-Acetyl-4-aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,True,0.10442890442890443
+Basin_Tajo,Metamizole,4-Aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,False,0.10442890442890443
+Basin_Basque_Country_internal_basins,Carbamazepine,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",parent-TP,pharmaceutical,False,0.0872072072072072
+Basin_Basque_Country_internal_basins,Carbamazepine,Carbamazepine,2-Hydroxycarbamazepine,parent-TP,pharmaceutical,False,0.0872072072072072
+Basin_Basque_Country_internal_basins,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",2-Hydroxycarbamazepine,TP-TP,pharmaceutical,False,0.0872072072072072
+Basin_Basque_Country_internal_basins,Metamizole,N-Acetyl-4-aminoantipyrine,4-Aminoantipyrine,TP-TP,pharmaceutical,False,0.0872072072072072
+Basin_Basque_Country_internal_basins,Metamizole,N-Acetyl-4-aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,True,0.0872072072072072
+Basin_Basque_Country_internal_basins,Metamizole,4-Aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,False,0.0872072072072072
+Basin_Basque_Country_internal_basins,Metformin,Metformin,Guanylurea,parent-TP,pharmaceutical,False,0.0872072072072072
+Basin_Basque_Country_internal_basins,Sulfamethoxazole,Sulfamethoxazole,Acetyl-sulfamethoxazole,parent-TP,pharmaceutical,True,0.0872072072072072
+Sec_Elbe_Upper,Atrazine,Atrazine,2-Hydroxyatrazine,parent-TP,pesticide,False,0.12896136941938469
+Sec_Elbe_Upper,Carbamazepine,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",parent-TP,pharmaceutical,True,0.12896136941938469
+Sec_Elbe_Upper,Carbamazepine,Carbamazepine,2-Hydroxycarbamazepine,parent-TP,pharmaceutical,False,0.12896136941938469
+Sec_Elbe_Upper,Carbamazepine,Carbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",parent-TP,pharmaceutical,False,0.12896136941938469
+Sec_Elbe_Upper,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",2-Hydroxycarbamazepine,TP-TP,pharmaceutical,False,0.12896136941938469
+Sec_Elbe_Upper,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine","10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,False,0.12896136941938469
+Sec_Elbe_Upper,Carbamazepine,2-Hydroxycarbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,True,0.12896136941938469
+Sec_Elbe_Upper,Cyromazine,Melamine,Cyromazine,parent-parent,industrial,False,0.12896136941938469
+Sec_Elbe_Upper,DEET,DEET,DEET carboxylic acid,parent-TP,repellent,True,0.12896136941938469
+Sec_Elbe_Upper,Gabapentin,Gabapentin,Gabapentin-Lactam,parent-parent,pharmaceutical,False,0.12896136941938469
+Sec_Elbe_Upper,Metalaxyl,Metalaxyl,Metalaxyl CGA108906,parent-TP,pesticide,False,0.12896136941938469
+Sec_Elbe_Upper,Metamizole,N-Acetyl-4-aminoantipyrine,4-Aminoantipyrine,TP-TP,pharmaceutical,False,0.12896136941938469
+Sec_Elbe_Upper,Metamizole,N-Acetyl-4-aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,True,0.12896136941938469
+Sec_Elbe_Upper,Metamizole,4-Aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,False,0.12896136941938469
+Sec_Elbe_Upper,Metazachlor,Metazachlor,Metazachlor ESA,parent-TP,pesticide,False,0.12896136941938469
+Sec_Elbe_Upper,Metazachlor,Metazachlor,Metazachlor BH479-12,parent-TP,pesticide,False,0.12896136941938469
+Sec_Elbe_Upper,Metazachlor,Metazachlor ESA,Metazachlor BH479-12,TP-TP,pesticide,False,0.12896136941938469
+Sec_Elbe_Upper,Metolachlor,Metolachlor,Metolachlor ESA,parent-TP,pesticide,False,0.12896136941938469
+Sec_Elbe_Upper,Metolachlor,Metolachlor,Metolachlor CGA 357704,parent-TP,pesticide,False,0.12896136941938469
+Sec_Elbe_Upper,Metolachlor,Metolachlor ESA,Metolachlor CGA 357704,TP-TP,pesticide,False,0.12896136941938469
+Sec_Elbe_Upper,Metoprolol,Metoprolol,Metoprolol acid,parent-TP,pharmaceutical,False,0.12896136941938469
+Sec_Elbe_Upper,Sulfamethoxazole,Sulfamethoxazole,Acetyl-sulfamethoxazole,parent-TP,pharmaceutical,False,0.12896136941938469
+Sec_Elbe_Upper,Terbuthylazine,Terbuthylazine,Terbuthylazine-2-hydroxy,parent-TP,pesticide,False,0.12896136941938469
+Sec_Elbe_Middle,Atrazine,Desethylatrazine,2-Hydroxyatrazine,TP-TP,pesticide,False,0.17023445463812437
+Sec_Elbe_Middle,Carbamazepine,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",parent-TP,pharmaceutical,False,0.17023445463812437
+Sec_Elbe_Middle,Carbamazepine,Carbamazepine,2-Hydroxycarbamazepine,parent-TP,pharmaceutical,False,0.17023445463812437
+Sec_Elbe_Middle,Carbamazepine,Carbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",parent-TP,pharmaceutical,False,0.17023445463812437
+Sec_Elbe_Middle,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",2-Hydroxycarbamazepine,TP-TP,pharmaceutical,True,0.17023445463812437
+Sec_Elbe_Middle,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine","10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,True,0.17023445463812437
+Sec_Elbe_Middle,Carbamazepine,2-Hydroxycarbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,True,0.17023445463812437
+Sec_Elbe_Middle,Chloridazon,Desphenyl chloridazon,Methyldesphenylchloridazon,TP-TP,pesticide,True,0.17023445463812437
+Sec_Elbe_Middle,DEET,DEET,DEET carboxylic acid,parent-TP,repellent,False,0.17023445463812437
+Sec_Elbe_Middle,Gabapentin,Gabapentin,Gabapentin-Lactam,parent-parent,pharmaceutical,True,0.17023445463812437
+Sec_Elbe_Middle,Metamizole,N-Acetyl-4-aminoantipyrine,4-Aminoantipyrine,TP-TP,pharmaceutical,False,0.17023445463812437
+Sec_Elbe_Middle,Metamizole,N-Acetyl-4-aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,True,0.17023445463812437
+Sec_Elbe_Middle,Metamizole,4-Aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,False,0.17023445463812437
+Sec_Elbe_Middle,Metolachlor,Metolachlor,Metolachlor ESA,parent-TP,pesticide,False,0.17023445463812437
+Sec_Elbe_Middle,Metoprolol,Metoprolol,Metoprolol acid,parent-TP,pharmaceutical,True,0.17023445463812437
+Sec_Elbe_Middle,Sulfamethoxazole,Sulfamethoxazole,Acetyl-sulfamethoxazole,parent-TP,pharmaceutical,True,0.17023445463812437
+Sec_Elbe_Middle,Terbuthylazine,Terbuthylazine,Terbuthylazine-2-hydroxy,parent-TP,pesticide,False,0.17023445463812437
+Sec_Elbe_Lower,Atrazine,Desethylatrazine,Atrazine,parent-TP,pesticide,False,0.11754838709677419
+Sec_Elbe_Lower,Atrazine,Desethylatrazine,2-Hydroxyatrazine,TP-TP,pesticide,False,0.11754838709677419
+Sec_Elbe_Lower,Atrazine,Atrazine,2-Hydroxyatrazine,parent-TP,pesticide,True,0.11754838709677419
+Sec_Elbe_Lower,Carbamazepine,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",parent-TP,pharmaceutical,True,0.11754838709677419
+Sec_Elbe_Lower,Carbamazepine,Carbamazepine,2-Hydroxycarbamazepine,parent-TP,pharmaceutical,True,0.11754838709677419
+Sec_Elbe_Lower,Carbamazepine,Carbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",parent-TP,pharmaceutical,True,0.11754838709677419
+Sec_Elbe_Lower,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",2-Hydroxycarbamazepine,TP-TP,pharmaceutical,True,0.11754838709677419
+Sec_Elbe_Lower,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine","10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,True,0.11754838709677419
+Sec_Elbe_Lower,Carbamazepine,2-Hydroxycarbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,True,0.11754838709677419
+Sec_Elbe_Lower,Cyromazine,Melamine,Cyromazine,parent-parent,industrial,False,0.11754838709677419
+Sec_Elbe_Lower,Gabapentin,Gabapentin,Gabapentin-Lactam,parent-parent,pharmaceutical,False,0.11754838709677419
+Sec_Elbe_Lower,Losartan,Losartan,Losartan Carboxylic acid,parent-TP,pharmaceutical,True,0.11754838709677419
+Sec_Elbe_Lower,Metamizole,N-Acetyl-4-aminoantipyrine,4-Aminoantipyrine,TP-TP,pharmaceutical,False,0.11754838709677419
+Sec_Elbe_Lower,Metamizole,N-Acetyl-4-aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,True,0.11754838709677419
+Sec_Elbe_Lower,Metamizole,4-Aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,False,0.11754838709677419
+Sec_Elbe_Lower,Metazachlor,Metazachlor,Metazachlor ESA,parent-TP,pesticide,False,0.11754838709677419
+Sec_Elbe_Lower,Metformin,Metformin,Guanylurea,parent-TP,pharmaceutical,False,0.11754838709677419
+Sec_Elbe_Lower,Metoprolol,Metoprolol,Metoprolol acid,parent-TP,pharmaceutical,True,0.11754838709677419
+Sec_Elbe_Lower,Sulfamethoxazole,Sulfamethoxazole,Acetyl-sulfamethoxazole,parent-TP,pharmaceutical,False,0.11754838709677419
+Sec_Elbe_Lower,Terbuthylazine,Desethylterbutylazine,Terbuthylazine-2-hydroxy,TP-TP,pesticide,False,0.11754838709677419
+Sec_Rhine_Upper,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",2-Hydroxycarbamazepine,TP-TP,pharmaceutical,True,0.0989648033126294
+Sec_Rhine_Upper,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine","10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,True,0.0989648033126294
+Sec_Rhine_Upper,Carbamazepine,2-Hydroxycarbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,True,0.0989648033126294
+Sec_Rhine_Upper,Chloridazon,Desphenyl chloridazon,Methyldesphenylchloridazon,TP-TP,pesticide,False,0.0989648033126294
+Sec_Rhine_Upper,Gabapentin,Gabapentin,Gabapentin-Lactam,parent-parent,pharmaceutical,False,0.0989648033126294
+Sec_Rhine_Upper,Losartan,Losartan,Losartan Carboxylic acid,parent-TP,pharmaceutical,False,0.0989648033126294
+Sec_Rhine_Upper,Metamizole,N-Acetyl-4-aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,False,0.0989648033126294
+Sec_Rhine_Upper,Metformin,Metformin,Guanylurea,parent-TP,pharmaceutical,False,0.0989648033126294
+Sec_Rhine_Upper,Metoprolol,Metoprolol,Metoprolol acid,parent-TP,pharmaceutical,True,0.0989648033126294
+Sec_Rhine_Lower,Carbamazepine,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",parent-TP,pharmaceutical,False,0.21424050632911393
+Sec_Rhine_Lower,Carbamazepine,Carbamazepine,2-Hydroxycarbamazepine,parent-TP,pharmaceutical,False,0.21424050632911393
+Sec_Rhine_Lower,Carbamazepine,Carbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",parent-TP,pharmaceutical,False,0.21424050632911393
+Sec_Rhine_Lower,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",2-Hydroxycarbamazepine,TP-TP,pharmaceutical,True,0.21424050632911393
+Sec_Rhine_Lower,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine","10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,True,0.21424050632911393
+Sec_Rhine_Lower,Carbamazepine,2-Hydroxycarbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,True,0.21424050632911393
+Sec_Rhine_Lower,Gabapentin,Gabapentin,Gabapentin-Lactam,parent-parent,pharmaceutical,False,0.21424050632911393
+Sec_Rhine_Lower,Metamizole,N-Acetyl-4-aminoantipyrine,4-Aminoantipyrine,TP-TP,pharmaceutical,True,0.21424050632911393
+Sec_Rhine_Lower,Metamizole,N-Acetyl-4-aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,True,0.21424050632911393
+Sec_Rhine_Lower,Metamizole,4-Aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,True,0.21424050632911393
+Sec_Rhine_Lower,Metolachlor,Metolachlor-NOA 413173,Metolachlor CGA 357704,TP-TP,pesticide,True,0.21424050632911393
+Sec_Danube_Upper,Carbamazepine,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",parent-TP,pharmaceutical,True,0.11583011583011583
+Sec_Danube_Upper,Carbamazepine,Carbamazepine,2-Hydroxycarbamazepine,parent-TP,pharmaceutical,True,0.11583011583011583
+Sec_Danube_Upper,Carbamazepine,Carbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",parent-TP,pharmaceutical,True,0.11583011583011583
+Sec_Danube_Upper,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",2-Hydroxycarbamazepine,TP-TP,pharmaceutical,True,0.11583011583011583
+Sec_Danube_Upper,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine","10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,True,0.11583011583011583
+Sec_Danube_Upper,Carbamazepine,2-Hydroxycarbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",TP-TP,pharmaceutical,True,0.11583011583011583
+Sec_Danube_Upper,Diazinon,Diazinon,2-Isopropyl-6-methyl-pyrimidin-4-ol,parent-TP,pesticide,False,0.11583011583011583
+Sec_Danube_Upper,Dimethachlor,Dimethachlor ESA,Dimethachlor CGA369873,TP-TP,pesticide,False,0.11583011583011583
+Sec_Danube_Upper,Gabapentin,Gabapentin,Gabapentin-Lactam,parent-parent,pharmaceutical,False,0.11583011583011583
+Sec_Danube_Upper,Losartan,Losartan,Losartan Carboxylic acid,parent-TP,pharmaceutical,False,0.11583011583011583
+Sec_Danube_Upper,Metamizole,N-Acetyl-4-aminoantipyrine,4-Aminoantipyrine,TP-TP,pharmaceutical,False,0.11583011583011583
+Sec_Danube_Upper,Metamizole,N-Acetyl-4-aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,True,0.11583011583011583
+Sec_Danube_Upper,Metamizole,4-Aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,False,0.11583011583011583
+Sec_Danube_Upper,Metazachlor,Metazachlor ESA,Metazachlor BH479-12,TP-TP,pesticide,False,0.11583011583011583
+Sec_Danube_Upper,Metolachlor,Metolachlor-NOA 413173,Metolachlor CGA 357704,TP-TP,pesticide,False,0.11583011583011583
+Sec_Danube_Upper,Metoprolol,Metoprolol,Metoprolol acid,parent-TP,pharmaceutical,True,0.11583011583011583
+Sec_Danube_Upper,Sulfamethoxazole,Sulfamethoxazole,Acetyl-sulfamethoxazole,parent-TP,pharmaceutical,False,0.11583011583011583
+Sec_Danube_Upper,Terbuthylazine,Desethylterbutylazine,Terbuthylazine,parent-TP,pesticide,True,0.11583011583011583
+Sec_Danube_Middle,Carbamazepine,Carbamazepine,"10,11-Dihydro-10-hydroxycarbamazepine",parent-TP,pharmaceutical,False,0.128454070201643
+Sec_Danube_Middle,Chloridazon,Desphenyl chloridazon,Methyldesphenylchloridazon,TP-TP,pesticide,False,0.128454070201643
+Sec_Danube_Middle,Cyromazine,Melamine,Cyromazine,parent-parent,industrial,False,0.128454070201643
+Sec_Danube_Middle,Dimethachlor,Dimethachlor ESA,Dimethachlor CGA369873,TP-TP,pesticide,False,0.128454070201643
+Sec_Danube_Middle,Gabapentin,Gabapentin,Gabapentin-Lactam,parent-parent,pharmaceutical,False,0.128454070201643
+Sec_Danube_Middle,Losartan,Losartan,Losartan Carboxylic acid,parent-TP,pharmaceutical,False,0.128454070201643
+Sec_Danube_Middle,Metamizole,N-Acetyl-4-aminoantipyrine,4-Aminoantipyrine,TP-TP,pharmaceutical,False,0.128454070201643
+Sec_Danube_Middle,Metamizole,N-Acetyl-4-aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,True,0.128454070201643
+Sec_Danube_Middle,Metamizole,4-Aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,False,0.128454070201643
+Sec_Danube_Middle,Metolachlor,Metolachlor,Metolachlor-NOA 413173,parent-TP,pesticide,True,0.128454070201643
+Sec_Danube_Middle,Metoprolol,Metoprolol,Metoprolol acid,parent-TP,pharmaceutical,True,0.128454070201643
+Sec_Danube_Middle,Sulfamethoxazole,Sulfamethoxazole,Acetyl-sulfamethoxazole,parent-TP,pharmaceutical,False,0.128454070201643
+Sec_Danube_Middle,Terbuthylazine,Desethylterbutylazine,Terbuthylazine,parent-TP,pesticide,False,0.128454070201643
+Sec_Danube_Middle,Terbuthylazine,Desethylterbutylazine,2-Hydroxydesethylterbuthylazine,TP-TP,pesticide,True,0.128454070201643
+Sec_Danube_Middle,Terbuthylazine,Terbuthylazine,2-Hydroxydesethylterbuthylazine,parent-TP,pesticide,False,0.128454070201643
+Sec_Danube_Lower,Carbamazepine,Carbamazepine,"10,11-Dihydro-10,11-dihydroxycarbamazepine",parent-TP,pharmaceutical,True,0.09585666293393057
+Sec_Danube_Lower,Cyromazine,Melamine,Cyromazine,parent-parent,industrial,False,0.09585666293393057
+Sec_Danube_Lower,Losartan,Losartan,Losartan Carboxylic acid,parent-TP,pharmaceutical,True,0.09585666293393057
+Sec_Danube_Lower,Metamizole,N-Acetyl-4-aminoantipyrine,4-Aminoantipyrine,TP-TP,pharmaceutical,False,0.09585666293393057
+Sec_Danube_Lower,Metamizole,N-Acetyl-4-aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,True,0.09585666293393057
+Sec_Danube_Lower,Metamizole,4-Aminoantipyrine,N-Formyl-4-aminoantipyrine,TP-TP,pharmaceutical,False,0.09585666293393057
+Sec_Danube_Lower,Metoprolol,Metoprolol,Metoprolol acid,parent-TP,pharmaceutical,False,0.09585666293393057
+Sec_Danube_Lower,Sulfamethoxazole,Sulfamethoxazole,Acetyl-sulfamethoxazole,parent-TP,pharmaceutical,False,0.09585666293393057

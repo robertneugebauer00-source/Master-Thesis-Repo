@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use this code or the derived data, please cite the thesis.
+title: "Stress architecture: evaluating network topology as a scale-independent metric for chemical perturbation – code and data"
+abstract: >-
+  Partial-correlation co-occurrence networks of 182 organic micropollutants in five European
+  river basins (Danube, Elbe, Rhine, Tajo, Basque Country), their community structure tested
+  against strength-preserving null models, compared with compound attributes (emission source,
+  use, structure, environmental fate) and with predicted mixture risk.
+type: software
+authors:
+  - family-names: Neugebauer
+    given-names: Robert
+    affiliation: RWTH Aachen University
+license: MIT
+date-released: 2026-11-29
+keywords:
+  - co-occurrence networks
+  - micropollutants
+  - graphical lasso
+  - community detection
+  - mixture risk
+  - ecotoxicology

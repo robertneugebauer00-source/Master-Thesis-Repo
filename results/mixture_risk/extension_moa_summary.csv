@@ -1,0 +1,11 @@
+basin,scope,n_sites,dominant_MOA,dominant_MOA_share,dominant_known_MOA,dominant_known_MOA_share,n_MOA_classes_to_90pct,n_MOA_classes_present
+Rhine,all_sites,63,unknown,0.3416603919369869,Photosynthesis inhibition,0.3008402713075048,4,14
+Rhine,RQ_gt_0.1_sites,20,unknown,0.350786146521878,Photosynthesis inhibition,0.31611235928781034,4,14
+Elbe,all_sites,153,Photosynthesis inhibition,0.3082698822383576,Photosynthesis inhibition,0.3082698822383576,5,14
+Elbe,RQ_gt_0.1_sites,80,Photosynthesis inhibition,0.3291367818329109,Photosynthesis inhibition,0.3291367818329109,5,14
+Danube,all_sites,127,Endocrine,0.6451170421672073,Endocrine,0.6451170421672073,3,14
+Danube,RQ_gt_0.1_sites,63,Endocrine,0.6694635396780387,Endocrine,0.6694635396780387,3,14
+Tajo,all_sites,27,Lipid metabolism,0.2926668028880785,Lipid metabolism,0.2926668028880785,5,14
+Tajo,RQ_gt_0.1_sites,8,Photosynthesis inhibition,0.34142859032288686,Photosynthesis inhibition,0.34142859032288686,5,14
+Basque,all_sites,20,Photosynthesis inhibition,0.6652250895335239,Photosynthesis inhibition,0.6652250895335239,4,14
+Basque,RQ_gt_0.1_sites,8,Photosynthesis inhibition,0.6858272860251788,Photosynthesis inhibition,0.6858272860251788,3,14

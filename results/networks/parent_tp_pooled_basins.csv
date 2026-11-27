@@ -1,0 +1,9 @@
+compound_class,pair_type,pairs,same,expected,share_same
+industrial,parent-parent,2,0,0.13513307769242916,0.0
+pesticide,TP-TP,34,17,0.15541218547159777,0.5
+pesticide,parent-TP,30,10,0.16011885526485575,0.3333333333333333
+pharmaceutical,TP-TP,18,8,0.15428556837275506,0.4444444444444444
+pharmaceutical,parent-TP,19,11,0.15313932198747016,0.5789473684210527
+pharmaceutical,parent-parent,3,0,0.15428556837275506,0.0
+repellent,parent-TP,2,1,0.16254871839287421,0.5
+surfactant,parent-TP,1,0,0.13775926833251673,0.0

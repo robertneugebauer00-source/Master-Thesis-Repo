@@ -1,0 +1,2796 @@
+basin,within_community,route_pair
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,agriculture - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - urban runoff
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - wastewater
+Elbe,False,industrial/other - urban runoff
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - urban runoff
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,agriculture - industrial/other
+Elbe,True,industrial/other - wastewater
+Elbe,True,agriculture - industrial/other
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,agriculture - industrial/other
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,agriculture - industrial/other
+Elbe,False,agriculture - urban runoff
+Elbe,False,agriculture - wastewater
+Elbe,True,agriculture - wastewater
+Elbe,False,agriculture - industrial/other
+Elbe,True,agriculture - industrial/other
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,agriculture - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - urban runoff
+Elbe,True,agriculture - urban runoff
+Elbe,False,agriculture - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,False,agriculture - agriculture
+Elbe,False,agriculture - wastewater
+Elbe,False,agriculture - agriculture
+Elbe,False,agriculture - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,True,agriculture - agriculture
+Elbe,False,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,True,industrial/other - urban runoff
+Elbe,True,industrial/other - wastewater
+Elbe,True,agriculture - industrial/other
+Elbe,False,industrial/other - wastewater
+Elbe,True,industrial/other - urban runoff
+Elbe,True,industrial/other - urban runoff
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,industrial/other - urban runoff
+Elbe,True,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,False,industrial/other - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - industrial/other
+Elbe,True,agriculture - industrial/other
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,agriculture - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,urban runoff - urban runoff
+Elbe,True,urban runoff - wastewater
+Elbe,True,agriculture - urban runoff
+Elbe,True,agriculture - urban runoff
+Elbe,True,urban runoff - urban runoff
+Elbe,False,urban runoff - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,False,agriculture - urban runoff
+Elbe,False,urban runoff - wastewater
+Elbe,True,industrial/other - urban runoff
+Elbe,False,urban runoff - wastewater
+Elbe,False,urban runoff - urban runoff
+Elbe,True,urban runoff - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,True,industrial/other - urban runoff
+Elbe,True,urban runoff - wastewater
+Elbe,True,industrial/other - urban runoff
+Elbe,False,urban runoff - wastewater
+Elbe,True,industrial/other - urban runoff
+Elbe,True,urban runoff - wastewater
+Elbe,True,industrial/other - urban runoff
+Elbe,True,agriculture - urban runoff
+Elbe,True,urban runoff - urban runoff
+Elbe,False,urban runoff - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,False,urban runoff - urban runoff
+Elbe,False,urban runoff - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,True,industrial/other - urban runoff
+Elbe,True,urban runoff - wastewater
+Elbe,True,agriculture - urban runoff
+Elbe,True,industrial/other - urban runoff
+Elbe,False,urban runoff - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,agriculture - urban runoff
+Elbe,False,urban runoff - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,False,industrial/other - urban runoff
+Elbe,True,urban runoff - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,True,industrial/other - urban runoff
+Elbe,True,urban runoff - urban runoff
+Elbe,True,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,agriculture - wastewater
+Elbe,True,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,agriculture - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,agriculture - industrial/other
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - industrial/other
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,agriculture - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - industrial/other
+Elbe,False,agriculture - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,False,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,urban runoff - wastewater
+Elbe,True,agriculture - urban runoff
+Elbe,True,urban runoff - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,True,industrial/other - urban runoff
+Elbe,False,industrial/other - urban runoff
+Elbe,False,wastewater - wastewater
+Elbe,True,agriculture - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,True,agriculture - industrial/other
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,agriculture - industrial/other
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - industrial/other
+Elbe,False,industrial/other - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,False,industrial/other - wastewater
+Elbe,False,industrial/other - industrial/other
+Elbe,True,industrial/other - industrial/other
+Elbe,False,industrial/other - industrial/other
+Elbe,True,industrial/other - industrial/other
+Elbe,True,agriculture - industrial/other
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - wastewater
+Elbe,True,agriculture - industrial/other
+Elbe,True,agriculture - industrial/other
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,False,agriculture - wastewater
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,False,agriculture - wastewater
+Elbe,True,agriculture - agriculture
+Elbe,False,agriculture - industrial/other
+Elbe,True,agriculture - wastewater
+Elbe,True,agriculture - wastewater
+Elbe,True,agriculture - industrial/other
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,agriculture - industrial/other
+Elbe,False,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,True,agriculture - urban runoff
+Elbe,True,industrial/other - urban runoff
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,agriculture - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - wastewater
+Elbe,True,agriculture - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,agriculture - industrial/other
+Elbe,True,agriculture - wastewater
+Elbe,False,agriculture - industrial/other
+Elbe,True,agriculture - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,urban runoff - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - industrial/other
+Elbe,True,industrial/other - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,urban runoff - wastewater
+Elbe,True,wastewater - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,True,industrial/other - wastewater
+Elbe,False,wastewater - wastewater
+Elbe,True,agriculture - agriculture
+Elbe,True,industrial/other - industrial/other
+Elbe,False,agriculture - industrial/other
+Elbe,False,agriculture - wastewater
+Elbe,True,industrial/other - industrial/other
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - industrial/other
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - urban runoff
+Elbe,True,industrial/other - urban runoff
+Elbe,True,industrial/other - urban runoff
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,agriculture - agriculture
+Elbe,True,wastewater - wastewater
+Elbe,False,industrial/other - industrial/other
+Elbe,True,industrial/other - industrial/other
+Elbe,True,agriculture - agriculture
+Elbe,True,industrial/other - industrial/other
+Elbe,True,agriculture - industrial/other
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,urban runoff - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,urban runoff - wastewater
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - wastewater
+Danube,False,agriculture - industrial/other
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - industrial/other
+Danube,True,agriculture - urban runoff
+Danube,True,agriculture - wastewater
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - wastewater
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - urban runoff
+Danube,True,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,agriculture - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,agriculture - agriculture
+Danube,True,industrial/other - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,agriculture - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,agriculture - industrial/other
+Danube,False,agriculture - industrial/other
+Danube,True,agriculture - urban runoff
+Danube,True,industrial/other - urban runoff
+Danube,True,industrial/other - urban runoff
+Danube,True,industrial/other - urban runoff
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,urban runoff - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,urban runoff - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,urban runoff - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,urban runoff - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,urban runoff - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,urban runoff - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,urban runoff - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,urban runoff - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,urban runoff - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,urban runoff - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,agriculture - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,urban runoff - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,urban runoff - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,urban runoff - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,agriculture - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,urban runoff - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,agriculture - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,agriculture - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,agriculture - wastewater
+Danube,False,agriculture - industrial/other
+Danube,False,agriculture - industrial/other
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,agriculture - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,urban runoff - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,agriculture - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,agriculture - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,False,industrial/other - industrial/other
+Danube,False,industrial/other - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,agriculture - urban runoff
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - agriculture
+Danube,True,urban runoff - urban runoff
+Danube,True,urban runoff - wastewater
+Danube,True,urban runoff - wastewater
+Danube,False,agriculture - urban runoff
+Danube,True,industrial/other - urban runoff
+Danube,True,agriculture - agriculture
+Danube,True,urban runoff - wastewater
+Danube,True,urban runoff - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,urban runoff - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,industrial/other - urban runoff
+Danube,False,industrial/other - industrial/other
+Danube,False,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,False,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,urban runoff - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,False,industrial/other - industrial/other
+Danube,True,industrial/other - wastewater
+Danube,False,industrial/other - industrial/other
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - industrial/other
+Danube,False,industrial/other - industrial/other
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,urban runoff - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,industrial/other - industrial/other
+Danube,False,industrial/other - urban runoff
+Danube,True,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,agriculture - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,agriculture - industrial/other
+Danube,False,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,False,industrial/other - urban runoff
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,agriculture - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - wastewater
+Danube,True,agriculture - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - urban runoff
+Danube,True,agriculture - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,urban runoff - wastewater
+Danube,True,urban runoff - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,False,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,urban runoff - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,agriculture - industrial/other
+Danube,True,agriculture - industrial/other
+Danube,True,agriculture - wastewater
+Danube,True,agriculture - industrial/other
+Danube,True,agriculture - industrial/other
+Danube,True,agriculture - wastewater
+Danube,True,industrial/other - urban runoff
+Danube,True,industrial/other - industrial/other
+Danube,False,industrial/other - urban runoff
+Danube,True,industrial/other - industrial/other
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - urban runoff
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - industrial/other
+Danube,True,urban runoff - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,urban runoff - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,agriculture - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - wastewater
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - industrial/other
+Danube,True,agriculture - industrial/other
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - agriculture
+Danube,False,agriculture - urban runoff
+Danube,False,agriculture - industrial/other
+Danube,True,agriculture - agriculture
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,False,urban runoff - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,False,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,agriculture - agriculture
+Danube,False,wastewater - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,urban runoff - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,False,urban runoff - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - wastewater
+Danube,False,industrial/other - wastewater
+Danube,True,agriculture - agriculture
+Danube,True,urban runoff - wastewater
+Danube,False,industrial/other - industrial/other
+Danube,True,industrial/other - industrial/other
+Danube,True,industrial/other - urban runoff
+Danube,True,industrial/other - urban runoff
+Danube,True,urban runoff - wastewater
+Danube,True,industrial/other - industrial/other
+Danube,False,industrial/other - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,wastewater - wastewater
+Danube,True,agriculture - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - industrial/other
+Danube,False,wastewater - wastewater
+Danube,True,industrial/other - wastewater
+Danube,True,agriculture - agriculture
+Danube,True,agriculture - agriculture
+Rhine,True,industrial/other - wastewater
+Rhine,True,industrial/other - industrial/other
+Rhine,True,industrial/other - industrial/other
+Rhine,False,industrial/other - wastewater
+Rhine,True,industrial/other - industrial/other
+Rhine,True,industrial/other - industrial/other
+Rhine,False,industrial/other - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,urban runoff - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,agriculture - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,agriculture - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,industrial/other - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,industrial/other - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,agriculture - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,True,agriculture - wastewater
+Rhine,True,industrial/other - industrial/other
+Rhine,True,agriculture - industrial/other
+Rhine,True,industrial/other - industrial/other
+Rhine,True,industrial/other - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,urban runoff - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,industrial/other - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,urban runoff - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,industrial/other - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,urban runoff - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,urban runoff - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,urban runoff - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,urban runoff - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,urban runoff - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,urban runoff - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,agriculture - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,industrial/other - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,agriculture - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,urban runoff - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,agriculture - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,urban runoff - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,industrial/other - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,agriculture - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,industrial/other - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,industrial/other - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,False,industrial/other - wastewater
+Rhine,False,industrial/other - wastewater
+Rhine,False,industrial/other - wastewater
+Rhine,False,industrial/other - wastewater
+Rhine,False,industrial/other - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,urban runoff - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,urban runoff - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,industrial/other - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,urban runoff - urban runoff
+Rhine,True,agriculture - urban runoff
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,urban runoff - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,False,urban runoff - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,urban runoff - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,urban runoff - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,agriculture - agriculture
+Rhine,True,wastewater - wastewater
+Rhine,True,agriculture - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,agriculture - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,urban runoff - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,agriculture - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,True,agriculture - industrial/other
+Rhine,True,industrial/other - industrial/other
+Rhine,True,industrial/other - industrial/other
+Rhine,True,agriculture - industrial/other
+Rhine,True,industrial/other - industrial/other
+Rhine,True,industrial/other - industrial/other
+Rhine,True,industrial/other - wastewater
+Rhine,True,agriculture - industrial/other
+Rhine,False,agriculture - wastewater
+Rhine,True,agriculture - industrial/other
+Rhine,True,agriculture - agriculture
+Rhine,True,agriculture - industrial/other
+Rhine,True,agriculture - industrial/other
+Rhine,True,agriculture - wastewater
+Rhine,True,industrial/other - industrial/other
+Rhine,True,industrial/other - wastewater
+Rhine,False,industrial/other - wastewater
+Rhine,True,agriculture - industrial/other
+Rhine,True,industrial/other - industrial/other
+Rhine,True,industrial/other - industrial/other
+Rhine,True,industrial/other - wastewater
+Rhine,True,agriculture - industrial/other
+Rhine,True,agriculture - industrial/other
+Rhine,True,agriculture - wastewater
+Rhine,True,industrial/other - industrial/other
+Rhine,True,industrial/other - industrial/other
+Rhine,True,industrial/other - industrial/other
+Rhine,True,industrial/other - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,urban runoff - wastewater
+Rhine,True,urban runoff - wastewater
+Rhine,True,urban runoff - wastewater
+Rhine,True,urban runoff - wastewater
+Rhine,True,urban runoff - wastewater
+Rhine,True,urban runoff - wastewater
+Rhine,False,industrial/other - urban runoff
+Rhine,True,urban runoff - wastewater
+Rhine,True,industrial/other - urban runoff
+Rhine,True,industrial/other - wastewater
+Rhine,False,wastewater - wastewater
+Rhine,True,industrial/other - industrial/other
+Rhine,True,agriculture - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,False,agriculture - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,agriculture - agriculture
+Rhine,True,agriculture - agriculture
+Rhine,True,agriculture - agriculture
+Rhine,True,agriculture - agriculture
+Rhine,True,agriculture - agriculture
+Rhine,True,agriculture - agriculture
+Rhine,True,agriculture - agriculture
+Rhine,True,agriculture - agriculture
+Rhine,True,agriculture - industrial/other
+Rhine,True,agriculture - wastewater
+Rhine,True,industrial/other - wastewater
+Rhine,True,agriculture - wastewater
+Rhine,True,wastewater - wastewater
+Rhine,True,agriculture - agriculture
+Rhine,True,agriculture - industrial/other
+Rhine,True,agriculture - wastewater
+Rhine,True,agriculture - industrial/other
+Rhine,True,industrial/other - industrial/other
+Rhine,True,industrial/other - wastewater
+Rhine,True,agriculture - agriculture
+Rhine,True,agriculture - industrial/other
+Rhine,True,industrial/other - industrial/other
+Rhine,True,agriculture - agriculture
+Rhine,True,agriculture - agriculture
+Rhine,True,agriculture - agriculture
+Rhine,True,agriculture - agriculture
+Rhine,True,industrial/other - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,industrial/other - industrial/other
+Tajo,True,industrial/other - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,False,urban runoff - wastewater
+Tajo,False,industrial/other - urban runoff
+Tajo,True,urban runoff - wastewater
+Tajo,True,urban runoff - wastewater
+Tajo,False,urban runoff - wastewater
+Tajo,False,urban runoff - wastewater
+Tajo,False,industrial/other - urban runoff
+Tajo,False,urban runoff - wastewater
+Tajo,False,industrial/other - urban runoff
+Tajo,False,industrial/other - urban runoff
+Tajo,True,agriculture - urban runoff
+Tajo,False,industrial/other - urban runoff
+Tajo,True,industrial/other - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,False,agriculture - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,True,industrial/other - industrial/other
+Tajo,False,industrial/other - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,True,industrial/other - industrial/other
+Tajo,True,industrial/other - industrial/other
+Tajo,False,agriculture - industrial/other
+Tajo,False,industrial/other - wastewater
+Tajo,True,industrial/other - industrial/other
+Tajo,True,wastewater - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,True,agriculture - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,agriculture - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,False,agriculture - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,False,agriculture - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,True,industrial/other - industrial/other
+Tajo,True,industrial/other - industrial/other
+Tajo,False,agriculture - industrial/other
+Tajo,False,industrial/other - wastewater
+Tajo,True,industrial/other - industrial/other
+Tajo,False,wastewater - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,False,agriculture - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,True,industrial/other - industrial/other
+Tajo,False,agriculture - industrial/other
+Tajo,False,industrial/other - wastewater
+Tajo,True,industrial/other - industrial/other
+Tajo,False,industrial/other - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,False,agriculture - industrial/other
+Tajo,False,industrial/other - wastewater
+Tajo,True,industrial/other - industrial/other
+Tajo,True,agriculture - wastewater
+Tajo,False,agriculture - industrial/other
+Tajo,False,industrial/other - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,False,industrial/other - wastewater
+Tajo,True,urban runoff - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,agriculture - urban runoff
+Tajo,True,agriculture - wastewater
+Tajo,True,urban runoff - wastewater
+Tajo,True,urban runoff - wastewater
+Tajo,True,industrial/other - urban runoff
+Tajo,True,urban runoff - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,False,urban runoff - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,industrial/other - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,urban runoff - wastewater
+Tajo,True,urban runoff - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,False,wastewater - wastewater
+Tajo,True,agriculture - agriculture
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,wastewater - wastewater
+Tajo,True,industrial/other - industrial/other
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,agriculture - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,agriculture - industrial/other
+Basque Country,True,agriculture - industrial/other
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,urban runoff - wastewater
+Basque Country,True,urban runoff - wastewater
+Basque Country,True,urban runoff - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,False,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,False,agriculture - wastewater
+Basque Country,False,industrial/other - wastewater
+Basque Country,False,agriculture - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,False,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,False,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,False,wastewater - wastewater
+Basque Country,False,wastewater - wastewater
+Basque Country,False,wastewater - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,False,industrial/other - wastewater
+Basque Country,True,industrial/other - industrial/other
+Basque Country,True,industrial/other - urban runoff
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,industrial/other - industrial/other
+Basque Country,False,agriculture - industrial/other
+Basque Country,False,industrial/other - industrial/other
+Basque Country,False,agriculture - industrial/other
+Basque Country,False,wastewater - wastewater
+Basque Country,True,urban runoff - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,False,agriculture - wastewater
+Basque Country,False,agriculture - wastewater
+Basque Country,False,wastewater - wastewater
+Basque Country,True,agriculture - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,agriculture - wastewater
+Basque Country,True,industrial/other - urban runoff
+Basque Country,True,industrial/other - industrial/other
+Basque Country,True,agriculture - industrial/other
+Basque Country,True,industrial/other - industrial/other
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,industrial/other - urban runoff
+Basque Country,True,agriculture - urban runoff
+Basque Country,True,urban runoff - wastewater
+Basque Country,True,industrial/other - urban runoff
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,agriculture - industrial/other
+Basque Country,False,agriculture - wastewater
+Basque Country,True,agriculture - industrial/other
+Basque Country,True,agriculture - agriculture
+Basque Country,False,industrial/other - wastewater
+Basque Country,True,agriculture - industrial/other
+Basque Country,False,agriculture - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,False,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,agriculture - agriculture
+Basque Country,True,industrial/other - industrial/other
+Basque Country,True,agriculture - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,industrial/other - industrial/other
+Basque Country,True,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,False,wastewater - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,wastewater - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,industrial/other - wastewater
+Basque Country,True,industrial/other - industrial/other
+Basque Country,True,wastewater - wastewater

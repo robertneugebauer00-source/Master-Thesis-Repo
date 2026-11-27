@@ -1,0 +1,61 @@
+== mixture-risk analysis ==
+[prep] MDL/2 matched by InChIKey for 572 of 610 compounds; pseudo-floor 1 ng/L for the rest
+[prep] 610 compounds in workbook, 412 with usable TRIDENT EC10 across 445 sites
+[sanity] reproduced 445 sites; max |diff| original 3.41e-13, corrected 4.44e-14
+[sanity] DEET + Methocarbamol = 94.4 % of the original summed sumTU (thesis quote: 94.4 %)
+[prep] primary axis covers 180 of 182 node-set compounds (all have usable EC10; the 2 absent ones are DEET and Methocarbamol, dropped by the corrected axis)
+
+[1] site-level risk (primary axis: 182 common compounds, corrected compound set, non-detects = 0)
+ basin  n_sites  median_sumTU  q1_sumTU  q3_sumTU  mean_sumTU  median_maxTU  pct_sites_RQ_gt_1  pct_sites_RQ_gt_0.1  mean_ratio_sumTU_maxTU  median_ratio_sumTU_maxTU  pct_sites_ratio_gt_2  n_sites_maxTU_ge_RQ1
+ Rhine       63        0.0114   0.00122     0.171       0.144        0.0047               3.17                 31.7                    2.18                      1.94                  47.6                     0
+  Elbe      153         0.104    0.0381       0.2       0.287        0.0426               5.88                 52.3                    2.41                      2.26                  57.5                     2
+Danube      127        0.0989    0.0473     0.271       0.572        0.0774               7.87                 49.6                    1.95                      1.63                  36.2                     5
+  Tajo       27        0.0664    0.0217     0.107       0.134        0.0562                  0                 29.6                    1.67                      1.27                  25.9                     0
+Basque       20        0.0786    0.0252     0.157       0.678        0.0289                 10                   40                    2.36                      2.21                    55                     1
+
+[2] community composition of basin sumTU (top-3 communities' cumulative share):
+  Rhine   top-3 share = 79.6%   | C1: 32% of sumTU, 25 compounds, wastewater
+  Elbe    top-3 share = 81.1%   | C1: 16% of sumTU, 44 compounds, wastewater
+  Danube  top-3 share = 81.6%   | C1: 9% of sumTU, 36 compounds, wastewater
+  Tajo    top-3 share = 73.5%   | C1: 17% of sumTU, 12 compounds, wastewater
+  Basque  top-3 share = 88.1%   | C1: 80% of sumTU, 16 compounds, wastewater
+  per-site community breadth (median #communities to reach >50% of site sumTU):
+ basin  n_sites  median_n_communities_to_50pct  mean_n_communities_to_50pct  mean_top_community_share  median_sumTU
+ Rhine       63                              1                         1.33                     0.652        0.0114
+  Elbe      153                              1                          1.4                     0.585         0.104
+Danube      127                              1                         1.26                     0.673        0.0989
+  Tajo       27                              1                         1.22                     0.697        0.0664
+Basque       20                              1                          1.3                     0.594        0.0786
+
+[3] Spearman(degree, TU share):
+ basin          scope   n  spearman_rho  p_value
+ Rhine   all_node_set 182          0.28 0.000128
+ Rhine connected_only 121         0.327 0.000252
+  Elbe   all_node_set 182         0.197  0.00758
+  Elbe connected_only 148          0.16   0.0513
+Danube   all_node_set 182         0.201  0.00664
+Danube connected_only 157           0.2   0.0121
+  Tajo   all_node_set 182         0.337 3.24e-06
+  Tajo connected_only  66       -0.0219    0.861
+Basque   all_node_set 182         0.356 8.33e-07
+Basque connected_only  75        -0.112    0.337
+
+[4] removal scenarios (top-10 captured share of basin sumTU):
+ basin  n_pool  share_top10_by_TU  share_top10_by_degree  share_top10_by_random_mean  gap_top10_TU_minus_degree  relative_AUC_gap  share_top1_by_TU  share_top1_by_degree
+ Rhine     174              0.918                  0.116                      0.0603                      0.801             0.771             0.298              3.26e-05
+  Elbe     180              0.847                  0.131                      0.0567                      0.716             0.782             0.307                 0.126
+Danube     180               0.94                0.00129                      0.0539                      0.938             0.978             0.327              2.12e-05
+  Tajo     131              0.931                 0.0162                      0.0721                      0.914             0.636             0.292               2.5e-06
+Basque     127              0.962                 0.0214                      0.0583                      0.941             0.706             0.665              7.99e-06
+
+[5] emission-route shares of basin sumTU:
+route   agriculture  industrial/other  urban runoff  wastewater
+basin                                                          
+Rhine         0.125             0.013         0.300       0.562
+Elbe          0.053             0.024         0.311       0.612
+Danube        0.031             0.340         0.041       0.589
+Tajo          0.015             0.017         0.271       0.697
+Basque        0.038             0.048         0.665       0.249
+
+== figures ==
+figures written to figures/

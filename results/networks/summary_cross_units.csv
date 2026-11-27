@@ -1,0 +1,92 @@
+statistic,unit_set,value
+modularity null: units with p at its bound,MAIN,5 of 5
+modularity null: dQ range,MAIN,0.123-0.230
+modularity null: z range,MAIN,7.8-39.9
+VI null: units p <= 0.05,MAIN,4 of 5
+Louvain vs Leiden reference ARI: median (range),MAIN,0.81 (0.79-1.00)
+MB: median Jaccard / median partition ARI,MAIN,0.20 / 0.51
+lens test: exceedances (expected by chance),MAIN,86 of 128 (~6)
+lens emission_route: units above / median ARI,MAIN,5/5 / 0.13
+lens source: units above / median ARI,MAIN,5/5 / 0.13
+lens source_with_crop: units above / median ARI,MAIN,5/5 / 0.14
+lens source_x_parent_TP: units above / median ARI,MAIN,5/5 / 0.13
+lens pathway: units above / median ARI,MAIN,5/5 / 0.15
+lens use_group: units above / median ARI,MAIN,4/5 / 0.14
+lens hydrophobicity_logKow: units above / median ARI,MAIN,0/5 / 0.01
+lens mobility_Koc: units above / median ARI,MAIN,1/5 / 0.01
+lens persistence: units above / median ARI,MAIN,1/5 / -0.00
+lens charge_at_pH7.5: units above / median ARI,MAIN,2/5 / 0.01
+lens detection_frequency: units above / median ARI,MAIN,5/5 / 0.19
+lens dominant_gradient: units above / median ARI,MAIN,5/5 / 0.16
+covariate-adjusted emission_route: units above,MAIN,5/5
+covariate-adjusted source: units above,MAIN,5/5
+covariate-adjusted use_group: units above,MAIN,5/5
+covariate-adjusted pathway: units above,MAIN,5/5
+surrogate lens null emission_route: units q <= 0.05,MAIN,4/5
+surrogate lens null source: units q <= 0.05,MAIN,4/5
+surrogate lens null use_group: units q <= 0.05,MAIN,4/5
+surrogate lens null pathway: units q <= 0.05,MAIN,4/5
+surrogate lens null parent_family: units q <= 0.05,MAIN,3/5
+Kendall: median ARI vs standard,MAIN,0.63
+standard: median units per chemical lens above chance,MAIN,4.0
+strict: median units per chemical lens above chance,MAIN,1.0
+rare-rare edge share (median) vs pair share,MAIN,0.38 vs 0.37
+emission_route | detection tertile: units p < 0.05,MAIN,4/5
+source | detection tertile: units p < 0.05,MAIN,4/5
+use_group | detection tertile: units p < 0.05,MAIN,3/5
+pathway | detection tertile: units p < 0.05,MAIN,5/5
+emission_route | fate: units p <= 0.05 (all strata),MAIN,5/5
+source | fate: units p <= 0.05 (all strata),MAIN,5/5
+use_group | fate: units p <= 0.05 (all strata),MAIN,4/5
+pathway | fate: units p <= 0.05 (all strata),MAIN,5/5
+fate | emission route: exceedances,MAIN,5 of 20 (~1.0)
+continuous logKow_crippen: units p_strat <= 0.05,MAIN,2/5
+continuous TPSA: units p_strat <= 0.05,MAIN,3/5
+continuous MW: units p_strat <= 0.05,MAIN,3/5
+modularity null: units with p at its bound,CROSS,10 of 10
+modularity null: dQ range,CROSS,0.123-0.326
+modularity null: z range,CROSS,7.8-38.7
+VI null: units p <= 0.05,CROSS,7 of 10
+Louvain vs Leiden reference ARI: median (range),CROSS,0.87 (0.65-1.00)
+MB: median Jaccard / median partition ARI,CROSS,0.20 / 0.44
+lens test: exceedances (expected by chance),CROSS,157 of 258 (~13)
+lens emission_route: units above / median ARI,CROSS,10/10 / 0.10
+lens source: units above / median ARI,CROSS,10/10 / 0.11
+lens source_with_crop: units above / median ARI,CROSS,10/10 / 0.10
+lens source_x_parent_TP: units above / median ARI,CROSS,10/10 / 0.09
+lens pathway: units above / median ARI,CROSS,10/10 / 0.08
+lens use_group: units above / median ARI,CROSS,9/10 / 0.10
+lens hydrophobicity_logKow: units above / median ARI,CROSS,0/10 / 0.00
+lens mobility_Koc: units above / median ARI,CROSS,0/10 / 0.00
+lens persistence: units above / median ARI,CROSS,0/10 / 0.00
+lens charge_at_pH7.5: units above / median ARI,CROSS,1/10 / -0.00
+lens detection_frequency: units above / median ARI,CROSS,10/10 / 0.20
+lens dominant_gradient: units above / median ARI,CROSS,10/10 / 0.17
+covariate-adjusted emission_route: units above,CROSS,10/10
+covariate-adjusted source: units above,CROSS,9/10
+covariate-adjusted use_group: units above,CROSS,9/10
+covariate-adjusted pathway: units above,CROSS,9/10
+surrogate lens null emission_route: units q <= 0.05,CROSS,9/10
+surrogate lens null source: units q <= 0.05,CROSS,9/10
+surrogate lens null use_group: units q <= 0.05,CROSS,9/10
+surrogate lens null pathway: units q <= 0.05,CROSS,9/10
+surrogate lens null parent_family: units q <= 0.05,CROSS,6/10
+Kendall: median ARI vs standard,CROSS,0.69
+standard: median units per chemical lens above chance,CROSS,7.0
+strict: median units per chemical lens above chance,CROSS,1.5
+rare-rare edge share (median) vs pair share,CROSS,0.33 vs 0.28
+emission_route | detection tertile: units p < 0.05,CROSS,9/10
+source | detection tertile: units p < 0.05,CROSS,9/10
+use_group | detection tertile: units p < 0.05,CROSS,8/10
+pathway | detection tertile: units p < 0.05,CROSS,9/10
+emission_route | fate: units p <= 0.05 (all strata),CROSS,10/10
+source | fate: units p <= 0.05 (all strata),CROSS,10/10
+use_group | fate: units p <= 0.05 (all strata),CROSS,9/10
+pathway | fate: units p <= 0.05 (all strata),CROSS,9/10
+fate | emission route: exceedances,CROSS,2 of 40 (~2.0)
+continuous logKow_crippen: units p_strat <= 0.05,CROSS,1/10
+continuous TPSA: units p_strat <= 0.05,CROSS,3/10
+continuous MW: units p_strat <= 0.05,CROSS,2/10
+"spatial scale ARI, same_river (CROSS pairs): median [IQR]",CROSS,"0.17 [0.12-0.18], n = 7"
+"spatial scale ARI, different_river (CROSS pairs): median [IQR]",CROSS,"0.09 [0.04-0.13], n = 38"
+basin vs own section ARI,MAIN,Basin_Elbe~Sec_Elbe_Upper: 0.29; Basin_Elbe~Sec_Elbe_Middle: 0.16; Basin_Elbe~Sec_Elbe_Lower: 0.51; Basin_Danube~Sec_Danube_Upper: 0.26; Basin_Danube~Sec_Danube_Middle: 0.31; Basin_Danube~Sec_Danube_Lower: 0.39; Basin_Rhine~Sec_Rhine_Upper: 0.22; Basin_Rhine~Sec_Rhine_Lower: 0.38

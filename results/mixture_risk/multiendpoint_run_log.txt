@@ -1,0 +1,46 @@
+== multi-endpoint mixture-risk analysis ==
+[prep] primary axis: 180 compounds (DEET, methocarbamol dropped by the corrected axis)
+[prep] TRIDENT2_aquatic_1.csv: 182 compounds with usable EC10 (range 801 - 5.92e+09 ng/L)
+[prep] TRIDENT2_aquatic_2.csv: 182 compounds with usable EC10 (range 89.7 - 3.51e+08 ng/L)
+[prep] TRIDENT2_aquatic_3.csv: 182 compounds with usable EC10 (range 948 - 3.46e+09 ng/L)
+[prep] corrected-axis consistency: DEET/methocarbamol excluded from every axis (plausibility correction); Caffeine override not applied to TRIDENT2 (plausible values)
+[prep] algal EC10 TRIDENT1 vs TRIDENT2 (n = 179): Spearman rho = 0.399
+
+== [1] risk by taxon and most-sensitive-endpoint axis ==
+axis    TRIDENT2_algae  TRIDENT2_daphnia  TRIDENT2_fish  multiendpoint_min  primary_algae_TRIDENT1
+basin                                                                                             
+Rhine                0                 0           1.59               1.59                    3.17
+Elbe              1.31                 0           1.31               3.27                    5.88
+Danube               0              3.15              0               3.15                    7.87
+Tajo                 0                 0              0                  0                       0
+Basque               5                 0              5                  5                      10
+multi-endpoint min vs primary (delta RQ>1 pp / median ratio):
+ basin  delta_RQ_gt_1_pp  delta_RQ_gt_0.1_pp  ratio_median_sumTU
+ Rhine             -1.59               -15.9               0.938
+  Elbe             -2.61               -24.8               0.433
+Danube             -4.72               -28.3               0.203
+  Tajo                 0               -18.5               0.183
+Basque                -5                  -5                0.62
+  R. subcapitata (GRO)   highest RQ>1 share: Basque (5.0 %), lowest: Rhine (0.0 %)
+  D. magna (REP)         highest RQ>1 share: Danube (3.1 %), lowest: Rhine (0.0 %)
+  P. promelas (REP)      highest RQ>1 share: Basque (5.0 %), lowest: Danube (0.0 %)
+
+== [2] rank stability (primary vs multi-endpoint min) ==
+  Rhine   rho = 0.498 (p 1.2e-12), top-10 shared 1/10, RQ>1 class changed at 3 sites, top-10 capture 91 %; within-TRIDENT2 (algae vs min) rho = 0.780, top-10 shared 6/10
+  Elbe    rho = 0.427 (p 2.2e-09), top-10 shared 2/10, RQ>1 class changed at 6 sites, top-10 capture 87 %; within-TRIDENT2 (algae vs min) rho = 0.738, top-10 shared 5/10
+  Danube  rho = 0.491 (p 2.6e-12), top-10 shared 3/10, RQ>1 class changed at 12 sites, top-10 capture 98 %; within-TRIDENT2 (algae vs min) rho = 0.803, top-10 shared 4/10
+  Tajo    rho = 0.760 (p 4.3e-35), top-10 shared 2/10, RQ>1 class changed at 0 sites, top-10 capture 95 %; within-TRIDENT2 (algae vs min) rho = 0.895, top-10 shared 4/10
+  Basque  rho = 0.789 (p 1.5e-39), top-10 shared 1/10, RQ>1 class changed at 1 sites, top-10 capture 97 %; within-TRIDENT2 (algae vs min) rho = 0.890, top-10 shared 5/10
+
+== [3] lens validation: predicted vs curated sensitive taxon ==
+agreement (all 180): 25.0 %; among lens-annotated (135): 33.3 % (chance 29.1 %, Cohen's kappa 0.06)
+predicted most-sensitive species counts: algae 46, daphnia 96, fish 38
+crosstab (predicted rows x lens columns):
+lens_sensitive_taxon      algae and plants  crustacean  fish  other taxa  NaN
+predicted_most_sensitive                                                     
+algae                                   17           5     4           0   20
+daphnia                                 45          21    13           3   14
+fish                                    17           6     7           4    4
+
+== figures ==
+figures written to figures/

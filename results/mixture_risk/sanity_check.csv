@@ -1,0 +1,7 @@
+check,value
+n_sites_reproduced,445.0
+max_abs_diff_sumTU_original,3.410605131648481e-13
+max_abs_diff_sumTU_corrected,4.440892098500626e-14
+DEET_share_of_total_sumTU,0.5654047806786147
+Methocarbamol_share_of_total_sumTU,0.3790147005999618
+DEET_plus_Methocarbamol_share,0.9444194812785764

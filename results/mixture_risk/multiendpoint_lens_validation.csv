@@ -1,0 +1,2 @@
+n_compounds,n_lens_annotated,agreement_all,agreement_annotated,chance_agreement_annotated,cohens_kappa,n_algal_both
+180,135,0.25,0.3333333333333333,0.29091906721536354,0.05981583223709659,46

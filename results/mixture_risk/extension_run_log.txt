@@ -1,0 +1,59 @@
+== ecotoxicology extensions of the mixture-risk analysis ==
+[prep] kr_moa_broad identical to mode_of_action for 100 % of the node set -> lens mode_of_action used
+== [0] TRIDENT quality fields ==
+alerts: SMILES Alert set for 0 of 412 compounds, Chemical Alert for 0; any alert: 0
+max cosine similarity: range 0.547 - 1.000, median 0.973
+mean cosine similarity: range -0.171 - 0.539, median 0.426
+endpoint match = 1: 140 of 412; effect match = 1: 71 of 412
+node set (n = 182): max cosine 0.547 - 1.000, 25th percentile 0.9113
+FILTER RULE: no SMILES/Chemical alert AND max cosine >= 0.9 (~25th percentile of the node set; drops the worst 19 %)
+high-confidence subset: 147 of 182 node-set compounds (81 %)
+  DEET: PASSES the filter (max cosine 1.000, endpoint match 1, effect match 1)
+  Methocarbamol: PASSES the filter (max cosine 1.000, endpoint match 1, effect match 1)
+  Caffeine: PASSES the filter (max cosine 1.000, endpoint match 1, effect match 1)
+
+== [1] applicability-domain sensitivity ==
+       median_sumTU                 pct_sites_RQ_gt_0.1                 pct_sites_RQ_gt_1                 top10_TU_capture                
+axis       full_182 high_confidence            full_182 high_confidence          full_182 high_confidence         full_182 high_confidence
+basin                                                                                                                                     
+Basque       0.0786          0.0671                  40              35                10              10             96.2            98.4
+Danube       0.0989          0.0917                49.6            47.2              7.87            7.09               94              96
+Elbe          0.104          0.0968                52.3            47.7              5.88            5.88             84.7            89.8
+Rhine        0.0114         0.00805                31.7            31.7              3.17            3.17             91.8            95.3
+Tajo         0.0664          0.0643                29.6            29.6                 0               0             93.1              96
+
+== [2] TP risk contribution ==
+  Rhine   parent  66.9 % | TP  33.1 % | top-10 TU: 4 of 10 are TPs
+  Elbe    parent  80.5 % | TP  19.5 % | top-10 TU: 4 of 10 are TPs
+  Danube  parent  81.2 % | TP  18.8 % | top-10 TU: 3 of 10 are TPs
+  Tajo    parent  75.9 % | TP  24.1 % | top-10 TU: 3 of 10 are TPs
+  Basque  parent  95.7 % | TP   4.3 % | top-10 TU: 2 of 10 are TPs
+  Elbe C5: 10 compounds (10 TPs), 0.28 % of Elbe ΣTU, holding 1.4 % of the Elbe TP ΣTU
+
+== [3] MOA composition of mixture risk ==
+  Rhine   all_sites        dominant unknown (34.2 %), known-dominant Photosynthesis inhibition (30.1 %), 4 classes to 90 %
+  Rhine   RQ_gt_0.1_sites  dominant unknown (35.1 %), known-dominant Photosynthesis inhibition (31.6 %), 4 classes to 90 %
+  Elbe    all_sites        dominant Photosynthesis inhibition (30.8 %), known-dominant Photosynthesis inhibition (30.8 %), 5 classes to 90 %
+  Elbe    RQ_gt_0.1_sites  dominant Photosynthesis inhibition (32.9 %), known-dominant Photosynthesis inhibition (32.9 %), 5 classes to 90 %
+  Danube  all_sites        dominant Endocrine (64.5 %), known-dominant Endocrine (64.5 %), 3 classes to 90 %
+  Danube  RQ_gt_0.1_sites  dominant Endocrine (66.9 %), known-dominant Endocrine (66.9 %), 3 classes to 90 %
+  Tajo    all_sites        dominant Lipid metabolism (29.3 %), known-dominant Lipid metabolism (29.3 %), 5 classes to 90 %
+  Tajo    RQ_gt_0.1_sites  dominant Photosynthesis inhibition (34.1 %), known-dominant Photosynthesis inhibition (34.1 %), 5 classes to 90 %
+  Basque  all_sites        dominant Photosynthesis inhibition (66.5 %), known-dominant Photosynthesis inhibition (66.5 %), 4 classes to 90 %
+  Basque  RQ_gt_0.1_sites  dominant Photosynthesis inhibition (68.6 %), known-dominant Photosynthesis inhibition (68.6 %), 3 classes to 90 %
+
+== [4] sensitive-taxon cross-check ==
+all 182 compounds by predicted sensitive taxon:
+algae and plants    80
+unassigned          39
+crustacean          32
+fish                24
+other taxa           7
+  Rhine   top-50: 25 of 50 algal; ΣTU on non-algal compounds 54.5 % (unassigned 42.3 %)
+  Elbe    top-50: 24 of 50 algal; ΣTU on non-algal compounds 51.1 % (unassigned 35.5 %)
+  Danube  top-50: 20 of 50 algal; ΣTU on non-algal compounds 12.1 % (unassigned 6.7 %)
+  Tajo    top-50: 23 of 50 algal; ΣTU on non-algal compounds 39.7 % (unassigned 30.6 %)
+  Basque  top-50: 24 of 50 algal; ΣTU on non-algal compounds 74.7 % (unassigned 70.6 %)
+
+== figures ==
+figures written to figures/

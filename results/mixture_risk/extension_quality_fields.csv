@@ -1,0 +1,183 @@
+max_cosine,mean_cosine,smiles_alert,chemical_alert,endpoint_match,effect_match,compound,high_confidence
+1.0000002,0.48081458,False,False,1,1,"1,3-Diphenylguanidine",True
+0.9530649,0.5150161,False,False,0,0,"1,3-Diphenylurea",True
+1.0000005,0.5242329,False,False,1,0,"1,5-Naphthalenediamine",True
+0.96026176,0.45042288,False,False,0,0,"1-(3-carboxypropyl)-3,7-dimethylxanthine",True
+0.83109295,0.47890133,False,False,0,0,1-Butyl-3-methyl-imidazolium,False
+0.92966175,0.49178934,False,False,0,0,1-Cyclohexyl-3-phenylurea,True
+0.91165495,0.49194095,False,False,0,0,1-Ethyl-3-methyl-imidazolium,True
+0.908767,0.46749055,False,False,0,0,"10,11-Dihydro-10,11-dihydroxycarbamazepine",True
+0.7899169,0.43383017,False,False,0,0,"10,11-Dihydro-10-hydroxycarbamazepine",False
+0.9999999,0.44619006,False,False,1,0,1H-Benzotriazole,True
+0.9856142,0.44077808,False,False,0,0,"2,2,6,6-Tetramethyl-4 piperidone",True
+1.0,0.37911242,False,False,1,0,"2,2,6,6-Tetramethylpiperidin-4-ol",True
+0.9851399,0.46620822,False,False,0,0,2-(2-(2-Methoxyethoxy)ethoxy)ethanol,True
+0.9725991,0.28015974,False,False,0,0,2-(2-Pyridyl)ethanol,True
+0.97480273,0.3478845,False,False,0,0,2-Benzothiazolesulfonic acid,True
+0.9262059,0.49744853,False,False,0,0,2-Hydroxyatrazine,True
+0.75555265,0.3324628,False,False,0,0,2-Hydroxycarbamazepine,False
+0.68560994,0.33063594,False,False,0,0,2-Hydroxydesethylterbuthylazine,False
+0.9097948,0.47530442,False,False,0,0,2-Hydroxyquinoline,True
+0.94966555,0.45705476,False,False,0,0,2-Isopropyl-6-methyl-pyrimidin-4-ol,True
+1.0000001,0.35127804,False,False,1,0,2-Naphthalene sulfonic acid,True
+0.94665605,0.47301885,False,False,0,0,4'-Aminoacetanilide,True
+0.968109,0.48264632,False,False,0,0,4-(Dimethylamino)pyridine,True
+0.94191027,0.46437156,False,False,0,0,4-Aminoantipyrine,True
+0.97589606,0.41445887,False,False,0,0,4-Aminobenzamide,True
+0.9074162,0.4700791,False,False,0,0,4-Formyl-antipyrine,True
+0.89170337,0.4944663,False,False,0,0,4-Hydroxybenzotriazole,False
+0.96235466,0.49126604,False,False,0,0,4-Hydroxyquinoline,True
+0.99999976,0.5326282,False,False,1,0,5-Methyl-1H-benzotriazole,True
+1.0000001,0.38906458,False,False,1,0,6:2 fluorotelomer sulfonic acid,True
+0.79487985,0.41717494,False,False,0,0,7-(Ethylamino)-4-methylcoumarin,False
+0.70365775,0.37855414,False,False,0,0,7-Amino-4-methylcoumarin,False
+0.9999998,0.34825155,False,False,1,0,7-Diethylamino-4-methylcoumarin,True
+0.97880924,0.42898694,False,False,0,0,Acesulfame,True
+1.0,0.35681695,False,False,1,1,Acetaminophen,True
+0.91579646,0.47999376,False,False,0,0,Acetyl-sulfamethoxazole,True
+0.87601525,0.47623748,False,False,0,0,Acridone,False
+0.9999999,0.39068815,False,False,0,0,Amantadine,True
+0.8712789,0.372167,False,False,0,0,Amisulpride,False
+0.94236374,0.4585039,False,False,0,0,Amphetamine,True
+0.8322931,0.35158876,False,False,0,0,Anastrozole,False
+0.99999976,0.26469278,False,False,1,1,Atenolol,True
+1.0000001,0.49517155,False,False,1,1,Atrazine,True
+1.0000004,0.31914127,False,False,1,1,Azoxystrobin,True
+1.0000005,0.47059205,False,False,1,0,Bentazone,True
+0.95170504,0.35630473,False,False,0,0,Benzenesulfonic acid,True
+1.0000005,0.4529598,False,False,1,0,Benzimidazole,True
+0.9688784,0.46578753,False,False,0,0,Benzophenone-4,True
+0.82821405,0.44919425,False,False,0,0,Benzoylecgonin,False
+0.9999997,0.34608224,False,False,1,1,Bezafibrate,True
+0.9999999,0.2235158,False,False,1,1,Bicalutamide,True
+0.7787941,0.4149448,False,False,0,0,Bisoprolol,False
+0.99999964,0.35781273,False,False,1,1,Bisphenol S,True
+1.0,0.43361634,False,False,1,1,Caffeine,True
+0.90296113,0.447272,False,False,0,0,Candesartan,True
+0.99999976,0.43096313,False,False,1,1,Carbamazepine,True
+0.9999996,0.21167879,False,False,1,1,Carbendazim,True
+0.7146853,0.39145163,False,False,0,0,Cetirizine,False
+1.0000002,0.34298697,False,False,1,1,Chlorothalonil-4-hydroxy,True
+0.9999999,0.48863035,False,False,1,0,Chlorotoluron,True
+1.0000002,-0.025477642,False,False,1,0,Citalopram,True
+0.99999994,0.31443885,False,False,0,0,Clarithromycin,True
+1.0,0.4701353,False,False,1,0,Climbazole,True
+0.9047059,0.49477074,False,False,0,0,Cotinine,True
+0.9724642,0.38692623,False,False,0,0,Cyclamate,True
+1.0000001,0.18313919,False,False,1,0,Cyromazine,True
+1.0000005,0.36223245,False,False,1,1,DEET,True
+0.9019773,0.4084795,False,False,0,0,DEET carboxylic acid,True
+1.0000001,-0.06323702,False,False,1,1,Daidzein,True
+0.99999976,0.43055663,False,False,1,0,Daminozide,True
+0.9612271,0.4741389,False,False,0,0,Denatonium,True
+0.8822305,0.46833092,False,False,0,0,Desethyl-napropamide,False
+0.99999994,0.14795847,False,False,1,1,Desethylatrazine,True
+0.99999976,-0.022503419,False,False,1,1,Desethylterbutylazine,True
+0.96896553,0.4338602,False,False,0,0,Desphenyl chloridazon,True
+0.98926896,0.49230438,False,False,0,0,Di-n-butyl phosphate,True
+0.99029756,0.41775018,False,False,0,0,Diacetylethylenediamine,True
+0.9999998,0.4008025,False,False,1,1,Diazinon,True
+1.0000002,0.49910522,False,False,1,0,Diclofenac,True
+0.9253657,0.48050195,False,False,0,0,Dicyclohexylurea,True
+0.9790562,0.46153665,False,False,0,0,Dimethachlor CGA369873,True
+0.94508195,0.45654678,False,False,0,0,Dimethachlor ESA,True
+0.9999999,0.42600024,False,False,1,0,Dimethenamid,True
+0.9594537,0.41016063,False,False,0,0,Dimethenamid ESA,True
+0.9332272,0.44680342,False,False,0,0,Dimethyl-5-sulfoisophthalate,True
+0.88925296,0.4699565,False,False,0,0,Diphenyl phosphate,False
+1.0000001,0.37405464,False,False,1,1,Diuron,True
+0.90429115,0.48372453,False,False,0,0,Ephedrine,True
+1.0,0.43489632,False,False,1,1,Fluconazole,True
+1.0000001,0.28185877,False,False,1,0,Fluvoxamine,True
+0.95629585,0.45607594,False,False,0,0,Formetanate,True
+0.9580965,0.38605943,False,False,0,0,Furosemide,True
+0.95672137,0.41490978,False,False,0,0,Gabapentin,True
+0.9254328,0.5001523,False,False,0,0,Gabapentin-Lactam,True
+1.0000004,0.39150488,False,False,1,1,Genistein,True
+0.94492406,0.44313273,False,False,0,0,Guanylurea,True
+0.84862757,0.44529244,False,False,0,0,Harman,False
+0.87147295,0.45263112,False,False,0,0,Hexa(methoxymethyl)melamine,False
+0.9999999,0.2127851,False,False,1,0,Hydrochlorothiazide,True
+0.9999999,0.42241645,False,False,0,0,Icaridin,True
+1.0000005,0.42006603,False,False,1,0,Imidacloprid,True
+0.90308976,0.44582963,False,False,0,0,Isoproturon,True
+0.8959443,0.39789048,False,False,0,0,Ketoprofen,False
+0.801002,0.39421582,False,False,0,0,Lamotrigine,False
+0.9390257,0.48993537,False,False,0,0,Lauryl diethanolamide,True
+0.8945162,0.4921267,False,False,0,0,Lenacil,False
+0.95452315,0.42582232,False,False,0,0,Lidocaine,True
+0.8191864,0.3997717,False,False,0,0,Losartan,False
+0.83317995,0.42174336,False,False,0,0,Losartan Carboxylic acid,False
+0.99999976,0.45818344,False,False,1,0,MCPA,True
+1.0000004,0.46673596,False,False,0,0,Mecoprop,True
+0.93837047,0.45834562,False,False,0,0,Melamine,True
+0.9400296,0.42090714,False,False,0,0,Memantine,True
+0.97676176,0.4234284,False,False,0,0,Mepiquat,True
+1.0000002,0.4657549,False,False,1,0,Metalaxyl,True
+0.9754238,0.44527012,False,False,0,0,Metalaxyl CGA108906,True
+0.96197796,0.4513669,False,False,0,0,Metamitron-desamino,True
+0.9179694,0.4752901,False,False,0,0,Metazachlor,True
+0.9247899,0.4418765,False,False,0,0,Metazachlor BH479-12,True
+0.9026808,0.49820858,False,False,0,0,Metazachlor ESA,True
+0.9226054,0.49663162,False,False,0,0,Metazachlor OA,True
+0.6943842,0.34927627,False,False,0,0,Metformin,False
+1.0000004,-0.171461,False,False,1,1,Methocarbamol,True
+0.9123493,0.46943372,False,False,0,0,Methyldesphenylchloridazon,True
+0.9999995,0.50280696,False,False,1,0,Metolachlor,True
+0.88259697,0.44007897,False,False,0,0,Metolachlor CGA 357704,False
+0.884755,0.4594288,False,False,0,0,Metolachlor ESA,False
+0.9169638,0.47439504,False,False,0,0,Metolachlor OA,True
+0.94320387,0.42873463,False,False,0,0,Metolachlor-NOA 413173,True
+0.9327773,0.5101302,False,False,0,0,Metoprolol,True
+0.82734185,0.42245087,False,False,0,0,Metoprolol acid,False
+0.99999976,0.51438904,False,False,1,0,"N,N-Dimethyldecan-1-amide",True
+0.9161907,0.47405085,False,False,0,0,N-Acetyl-4-aminoantipyrine,True
+1.0000002,0.503422,False,False,0,0,N-Butylbenzenesulfonamide,True
+0.97471344,0.47412616,False,False,0,0,N-Ethyl-3-methylbenzamide,True
+0.8861319,0.47427577,False,False,0,0,N-Ethyl-o-toluenesulfonamide,False
+0.91397965,0.4760575,False,False,0,0,N-Formyl-4-aminoantipyrine,True
+0.95002913,0.48802722,False,False,0,0,N-Lauroylethanolamine,True
+0.9499972,0.4602838,False,False,0,0,Naproxen,True
+0.9808197,0.46417058,False,False,0,0,Nicosulfuron,True
+0.5471994,0.23427805,False,False,0,0,Oxazepam,False
+0.9045925,0.4038214,False,False,0,0,Oxypurinol,True
+1.0000005,0.42163405,False,False,1,0,Perfluorohexanoic acid,True
+1.0000001,0.46896613,False,False,1,1,Perfluorooctanesulfonic acid,True
+0.9319643,0.48268795,False,False,0,0,Phenazone,True
+0.95133924,0.45475814,False,False,0,0,Phenylbenzimidazole sulfonic acid,True
+0.8332398,0.3786815,False,False,0,0,Pindolol,False
+0.9495907,-0.16134924,False,False,0,0,Pravastatin,True
+0.9999998,0.4259019,False,False,1,1,Propiconazole,True
+0.9999995,0.3999701,False,False,1,1,Propranolol,True
+0.93884784,0.4648367,False,False,0,0,Propyphenazone,True
+0.80390966,0.39910918,False,False,0,0,Ranitidine,False
+0.9472723,0.45869717,False,False,0,0,Saccharin,True
+0.8804587,0.35641617,False,False,0,0,Sidenafil,False
+0.9999999,0.52916336,False,False,1,1,Simazine,True
+0.92930925,0.44363016,False,False,0,0,Sotalol,True
+0.9675909,0.21831612,False,False,0,0,Sucralose,True
+1.0000002,0.19829889,False,False,1,1,Sulfamethoxazole,True
+0.84372383,0.46624866,False,False,0,0,Sulfapyridine,False
+0.9112115,0.46922043,False,False,0,0,TMDD,True
+0.9999999,0.4919403,False,False,1,1,Tebuconazole,True
+0.71058905,0.37247154,False,False,0,0,Telmisartan,False
+1.0000002,0.46563077,False,False,1,1,Terbuthylazine,True
+0.9141441,0.47780693,False,False,0,0,Terbuthylazine-2-hydroxy,True
+1.0000005,0.36932465,False,False,1,0,Terbutryn,True
+1.0000001,0.37175187,False,False,1,0,Tetraacetylethylenediamine,True
+0.9819281,0.40656883,False,False,0,0,Tetrabutylammonium,True
+0.9805409,0.48327535,False,False,0,0,Tetraglyme,True
+1.0000001,0.4090896,False,False,1,0,Thiacloprid,True
+0.9649384,0.47331756,False,False,0,0,Torasemide,True
+0.8643365,0.3847861,False,False,0,0,Tramadol,False
+1.0000002,0.5323544,False,False,1,1,Tri(butoxyethyl) phosphate,True
+1.0,0.5329971,False,False,0,0,Tributyl phosphate,True
+1.0,0.3677723,False,False,1,0,Triethyl phosphate,True
+0.9765514,0.50200003,False,False,0,0,Triglyme,True
+1.0000001,0.15420572,False,False,1,1,Trimethoprim,True
+1.0000002,0.515303,False,False,1,0,Tripropylamine,True
+1.0,0.4551458,False,False,1,1,Tris(2-chloroethyl) phosphate,True
+0.6977531,0.3234948,False,False,0,0,Valsartan,False
+1.0,0.42540166,False,False,1,1,Verapamil,True
+0.97345835,0.4027507,False,False,0,0,m-Xylene-4-sulfonic acid,True
+0.9999995,0.3685896,False,False,0,0,p-Toluenesulfonamide,True

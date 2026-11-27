@@ -1,0 +1,14 @@
+# Python 3.12 (thesis environment: 3.12.6)
+# Versions pinned to the environment the thesis results were produced with, where known.
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+networkx==3.7
+netneurotools==0.3.0
+leidenalg==0.12.0
+igraph==1.0.0          # python-igraph
+rdkit
+openpyxl
+matplotlib
+joblib
