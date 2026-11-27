@@ -1,9 +1,9 @@
 # Stress architecture: evaluating network topology as a scale-independent metric for chemical perturbation
 
-Code and data for the Master's thesis of **Robert Neugebauer**, Chair of Ecotoxicology and Environmental Risk Assessment, RWTH Aachen University (2026): co-occurrence networks of micropollutants in five European river basins.
+Code and data for the Master's thesis of **Robert Neugebauer**, Submitted to the Chair of Ecotoxicology and Environmental Risk Assessment, RWTH Aachen University (2026): Co-occurrence networks of micropollutants in five European river basins.
 
 The thesis builds partial-correlation co-occurrence networks of 182 organic micropollutants measured at
-European stream sites (Finckh et al., 2023), finds their communities with the Leiden algorithm, tests
+European stream sites (Finckh et al., 2024), finds their communities with the Leiden algorithm, tests
 them against strength-preserving null models, compares them with compound attributes ("lenses":
 emission source, use, chemical structure, ecotoxicology, environmental fate) and with predicted
 mixture risk (toxic units from TRIDENT predictions).
@@ -84,7 +84,8 @@ ClassyFire and two external exports, both included in `networks/inputs/`:
 1. `CCD-Batch-Search_2026-10-01_05_51_43.csv`: batch search of the 182 DTXSIDs
    (`comptox_batch_search_DTXSIDs.txt`) in the [CompTox Chemicals Dashboard](https://comptox.epa.gov/dashboard/batch-search)
    on 1 October 2026, with the OPERA predictions (logP, Koc, pKa), ready biodegradability and ToxPrint chemotypes.
-2. `PubChem_all_transformations_wExtraInfo.csv`: all transformations recorded in PubChem (Kim et al., 2023),
+   
+3. `PubChem_all_transformations_wExtraInfo.csv`: all transformations recorded in PubChem (Kim et al., 2023),
    with extra compound information.
 
 `inputs/lens_table.csv` is a frozen copy of the table used for the thesis results; the rebuild from the two
@@ -95,16 +96,16 @@ To check a rebuild after updating the exports, run `python compare_lens_tables.p
 ## Notes on reproducibility
 
 - All random steps use fixed seeds (networks: 42 and 1–9; surrogates: 20260920 + b; Leiden: 0–199).
+- 
 - Non-detects are imputed with MDL/2 for network inference only; every toxic-unit calculation sets them to 0
   (`ND_PRIMARY` in `mixture_risk/analysis.py`), with MDL/2 as a sensitivity check (`*_sensitivity_mdl2.csv`).
+  
 - Stress axis (gradient test, Figure 10): all compounds with an EC10. Risk axis (Figures 11–12, Table 6):
   the 182 network compounds. Corrected axis: DEET and methocarbamol excluded, caffeine EC10 = 10 mg/L.
+  
 - Spatial units: 5 basins (main text) and 10 non-overlapping units (8 river sections + Tajo + Basque Country)
   for comparisons across units; networks are estimated for all 13 distinct units.
 
-## Citation
-
-Neugebauer, R. (2026). *Stress architecture: evaluating network topology as a scale-independent metric for chemical perturbation*. Master's thesis, RWTH Aachen University. See `CITATION.cff`.
 
 ## License
 
